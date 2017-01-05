@@ -10,15 +10,16 @@ title: Vey.ie
 
 ## About Me  
 I'm Eoin, An undergrad software developer with extensive experience in App and Web dev, Automation and Applied Problem Solving  
-Currently studying for my BSc In Computational Thinking(_Mathematics, Computer Science and Philosophy_) in Maynooth Universit
+Currently studying for my BSc In Computational Thinking(_Mathematics, Computer Science and Philosophy_) in Maynooth University
 
 ### Awards
+
 #### 2016
-Competitor with Team Ireland in the International Olympiad in Informatics in Kazan  
+Competitor with Team Ireland in the [International Olympiad in Informatics](i2016.ru) in Kazan  
 Competed for Ireland in the [CIIC](http://www.oei.es/historico/ciic.htm)  
 Placed 1st in the All Ireland Collegiate Programming Competition and the All Ireland Programming Olympiad  
 Spearheaded the team that placed 2nd in the UK & Ireland Programming Competition out of all Irish teams and 26th internationally.  
-Won the ESA's #SpaceRocks competition  
+Won the ESA's [_#SpaceRocks_ competition](http://www.esa.int/Our_Activities/Human_Spaceflight/Principia/spacerocks)  
 Achieved 615 points in my Leaving Cert  
 5th place in the AIB Datahack
 
