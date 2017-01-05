@@ -3,18 +3,20 @@ layout: default
 title: Vey.ie
 ---
 
-## Eoin Davey
+# Eoin Davey
 * [CV](https://docs.google.com/document/d/14gWh7T5lzNq0w3aPesylSC-1hQ93iwmKz71yhpBdMfg/edit?usp=sharing)
 * [Blog](../2016/01/05/Test-Post-Please-Ignore)
 * [Github](github.com/EoinDavey)
 
 ## About Me  
+
 I'm Eoin, An undergrad software developer with extensive experience in App and Web dev, Automation and Applied Problem Solving  
-Currently studying for my BSc In Computational Thinking(_Mathematics, Computer Science and Philosophy_) in Maynooth University
+Currently studying for my BSc In Computational Thinking (_Mathematics, Computer Science and Philosophy_) in Maynooth University
 
 ### Awards
 
 #### 2016
+
 Competitor with Team Ireland in the [International Olympiad in Informatics](i2016.ru) in Kazan  
 Competed for Ireland in the [CIIC](http://www.oei.es/historico/ciic.htm)  
 Placed 1st in the All Ireland Collegiate Programming Competition and the All Ireland Programming Olympiad  
@@ -24,9 +26,11 @@ Achieved 615 points in my Leaving Cert
 5th place in the AIB Datahack
 
 #### 2015
+
 Came 2nd in the All Ireland Senior Science quiz
 
 #### 2014
+
 Won the Network For Teaching Entrepreneurship's National Innovation and the Sligo Enterprise Board Innovation Award for an App development company  
 Achieved 3rd place in the senior division of Google's All Ireland programming competion _Call to Code_  
 Reached the finals of the Junior Science olympiad  
