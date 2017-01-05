@@ -1,0 +1,7 @@
+---
+---
+@import "{{ site.theme}}";
+
+a.email {
+    background: url(../images/email.png) no-repeat 1px;
+}
