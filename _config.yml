@@ -4,3 +4,6 @@ future: false
 name: Vey.ie
 title: Vey.ie
 description: Problem solver/creator. CS/Maths/Philosophy Undergrad student @ NUIM, Ireland
+
+gems:
+  -jekyll-sitemap
