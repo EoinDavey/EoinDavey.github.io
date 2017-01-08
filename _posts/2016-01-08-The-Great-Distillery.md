@@ -1,9 +1,9 @@
 ---
 layout: default
-title: The Great Distillery of Education
+title: The Great Distillery
 date: 08/01/2016
 ---
-# The Great Distillery of Education
+# The Great Distiller
 
 ### What is the real purpose of education?
 
