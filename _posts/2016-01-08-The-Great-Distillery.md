@@ -4,6 +4,7 @@ title: The Great Distillery of Education
 date: 08/01/2016
 ---
 # The Great Distillery of Education
+
 ### What is the real purpose of education?
 
 There is a common misunderstanding about education that permeates our society. Many people are under the illusion that education exists to make people smarter or to foster talent. Everyone is expected to progress through the stages of education and emerge intelligent, knowledgeable and ready for work. Unfortunately for many people, this is a fundamental misunderstanding of the core purpose of the education system.
