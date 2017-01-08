@@ -3,7 +3,7 @@ layout: default
 title: The Great Distillery
 date: 08/01/2016
 ---
-# The Great Distiller
+# The Great Distillery
 
 ### What is the real purpose of education?
 
