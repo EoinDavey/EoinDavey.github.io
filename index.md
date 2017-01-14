@@ -14,9 +14,12 @@ Currently studying for my BSc In Computational Thinking (_Mathematics, Computer 
 
 ## Awards
 
+* ### 2017
+ 
+  * [One of Silicon Republic's top 25 young scientists](https://www.siliconrepublic.com/innovation/25-young-scientist-winners)
+
 * ### 2016
 
-  * [One of Silicon Republic's top 25 young scientists](https://www.siliconrepublic.com/innovation/25-young-scientist-winners)
   * Competitor with Team Ireland in the [International Olympiad in Informatics](i2016.ru) in Kazan  
   * Competed for Ireland in the [CIIC](http://www.oei.es/historico/ciic.htm)  
   * Placed 1st in the All Ireland Collegiate Programming Competition and the All Ireland Programming Olympiad  
