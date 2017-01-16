@@ -25,6 +25,7 @@ Surely this doesn't mean what I think it means, if it always encrypts a constant
 I wrote a quick program to check
 
 ```C
+{% highlight C %}
 #include<unistd.h>
 #include<crypt.h>
 #include<stdio.h>
@@ -37,6 +38,7 @@ int main(){
     }
     return 0;
 }
+{% endhighlight %}
 ```
 Compile with crypt library linked (_gcc cryptTest.c -lcrypt_)
 
