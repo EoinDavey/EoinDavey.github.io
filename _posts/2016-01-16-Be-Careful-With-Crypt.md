@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: default
 title: Be careful with C's encryption algorithm
 date: 2016/01/16
 ---
@@ -40,6 +40,6 @@ Compile with crypt library linked (_gcc cryptTest.c -lcrypt_)
 
 And sure enough it is true, provided the same salt is supplied, the password only depends on the first 8 characters of the password
 
-![Not good]({{site.base_url}}/images/CryptTest.png)
+![Not good]({{site.base_url}}/assets/images/CryptTest.png)
 
 Seems to me that this is a potentially very dangerous problem that could arise if someone was not careful when they read the man page for the function.
