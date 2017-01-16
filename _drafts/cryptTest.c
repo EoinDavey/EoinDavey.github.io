@@ -4,8 +4,9 @@
 
 int main(){
     char in[200];
-    gets(in);
-    char * hash = crypt(in, "aa");
-    printf("%s\n", hash);
+    while(gets(in)){
+        char * hash = crypt(in, "aa");
+        printf("%s\n", hash);
+    }
     return 0;
 }

@@ -1,3 +1,5 @@
 *~
 *.un
 _site/
+*.out
+*.bak
