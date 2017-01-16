@@ -15,6 +15,7 @@ A few days ago a friend of mine who's learning C messaged me to ask me about the
 
 This seems fine, The DES algorithm uses 56 bit keys to encrypt 64 bit blocks of text. It makes sense to take a 56 bit key from the text, and then encrypt the password with it.  
 However
+
 > This 56-bit key is used to
  encrypt repeatedly a constant string (usually a string consisting of
  all zeros)
@@ -22,6 +23,7 @@ However
 Surely this doesn't mean what I think it means, if it always encrypts a constant string then does the encryption algorithm only depend on the first 8 characters of the password?
 
 I wrote a quick program to check
+
 ```C
 #include<unistd.h>
 #include<crypt.h>
@@ -40,6 +42,6 @@ Compile with crypt library linked (_gcc cryptTest.c -lcrypt_)
 
 And sure enough it is true, provided the same salt is supplied, the password only depends on the first 8 characters of the password
 
-![Not good]({{site.base_url}}/assets/images/CryptTest.png)
+![Not good]({{site.base_url}}/assets/images/CryptImage.png)
 
 Seems to me that this is a potentially very dangerous problem that could arise if someone was not careful when they read the man page for the function.
