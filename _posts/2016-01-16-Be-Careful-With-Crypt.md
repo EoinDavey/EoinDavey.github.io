@@ -24,7 +24,6 @@ Surely this doesn't mean what I think it means, if it always encrypts a constant
 
 I wrote a quick program to check
 
-```C
 {% highlight C %}
 #include<unistd.h>
 #include<crypt.h>
@@ -39,7 +38,7 @@ int main(){
     return 0;
 }
 {% endhighlight %}
-```
+
 Compile with crypt library linked (_gcc cryptTest.c -lcrypt_)
 
 And sure enough it is true, provided the same salt is supplied, the password only depends on the first 8 characters of the password
