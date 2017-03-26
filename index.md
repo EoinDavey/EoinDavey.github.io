@@ -17,6 +17,7 @@ Currently studying for my BSc In Computational Thinking (_Mathematics, Computer 
 * ### 2017
  
   * [One of Silicon Republic's top 25 young scientists](https://www.siliconrepublic.com/innovation/25-young-scientist-winners)
+  * 1st place NUIM, 3rd Place Ireland in Google Hash Code 2017
 
 * ### 2016
 
