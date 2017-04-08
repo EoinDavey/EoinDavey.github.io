@@ -4,6 +4,10 @@ title: Dynamic Dynamic-Programming
 date: 8/04/2016
 ---
 
+# Dynamic Dynamic-Programming
+
+## How do we improve the memory usage of a dynamic programming algorithm
+
 Dynamic Programming (DP) is an incredibly useful paradigm that allows for the solution of many NP-Complete problems in pseudo-polynomial time. By breaking up problems into their subproblems we can solve each subproblem once and store its result, hence removing the need for the computation of overlapping sub-problems.
 
 The main benefit of DP is the tradeoff of memory space vs time. A lot of computation time is saved by storing the results of previous computation. However, most DP applications, especially "bottum up" DP solutions use far more memory than is actually required. As it unknown before runtime what subproblems will need to be solved, the standard approach taught in most colleges and applied by most programmers involves allocating an n-dimensional array that can store the results of all subproblems. This however is unnecessary.
