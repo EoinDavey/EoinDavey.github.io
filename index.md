@@ -9,17 +9,18 @@ title: Vey.ie
 
 ## About Me  
 
-I'm Eoin, An undergrad software developer with extensive experience in App and Web dev, Automation and Applied Problem Solving  
-Currently studying for my BSc In Computational Thinking (_Mathematics, Computer Science and Philosophy_) in Maynooth University
+I'm Eoin, I'm currently studying for my BSc In Computational Thinking (_Mathematics, Computer Science and Philosophy_) in Maynooth University.
+My strengths lie mainly in software development, applied problem solving and mathematics.
 
 ## Awards
 
-* ### 2017
+* ### 2017 (_1st year university_)
  
   * [One of Silicon Republic's top 25 young scientists](https://www.siliconrepublic.com/innovation/25-young-scientist-winners)
   * 1st place NUIM, 3rd Place Ireland in Google Hash Code 2017
+  * 1st place NUIM, 4th Place overall in National Maths Intevarsity 2017
 
-* ### 2016
+* ### 2016 (_6th year secondary_)
 
   * Competitor with Team Ireland in the [International Olympiad in Informatics](i2016.ru) in Kazan  
   * Competed for Ireland in the [CIIC](http://www.oei.es/historico/ciic.htm)  
@@ -30,11 +31,12 @@ Currently studying for my BSc In Computational Thinking (_Mathematics, Computer 
   * 5th place in the AIB Datahack  
   * John Curley Award for Science
 
-* ### 2015
+* ### 2015 (_5th year secondary_)
 
   * Came 2nd in the All Ireland Senior Science quiz
+  * Student of the year in Maths, Applied Maths, and Physics
 
-* ### 2014
+* ### 2014 (_Transition Year secondary_)
 
   * Won the Network For Teaching Entrepreneurship's National Innovation and the Sligo Enterprise Board Innovation Award for an App development company  
   * Achieved 3rd place in the senior division of Google's All Ireland programming competion _Call to Code_  
