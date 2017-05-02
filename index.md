@@ -10,7 +10,7 @@ title: Vey.ie
 ## About Me  
 
 I'm Eoin, I'm currently studying for my BSc In Computational Thinking (_Mathematics, Computer Science and Philosophy_) in Maynooth University.
-My strengths lie mainly in software development, applied problem solving and mathematics.
+My strengths lie mainly in software development, applied problem solving and mathematics. I'm also the current president of [SocIT](https://www.facebook.com/groups/SocITMaynooth/) and an avid competitive programmer.
 
 ## Awards
 
@@ -19,6 +19,7 @@ My strengths lie mainly in software development, applied problem solving and mat
   * [One of Silicon Republic's top 25 young scientists](https://www.siliconrepublic.com/innovation/25-young-scientist-winners)
   * 1st place NUIM, 3rd Place Ireland in Google Hash Code 2017
   * 1st place NUIM, 4th Place overall in National Maths Intevarsity 2017
+  * Elected president of [SocIT](https://www.facebook.com/groups/SocITMaynooth/)
 
 * ### 2016 (_6th year secondary_)
 
