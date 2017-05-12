@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Be careful with C's encryption algorithm
-date: 2016/01/16
+date: 2017/01/16
 ---
 
 The standard GNU C distribution comes with a built-in password encryption function, [crypt.](http://man7.org/linux/man-pages/man3/crypt.3.html) A seemingly innocent function that uses the long standing DES encryption algorithm. Ignoring the fact that DES has become obsolete over time, the crypt function itself has a glaring problem with it that might not jump out immediately.

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Dynamic Dynamic-Programming
-date: 8/04/2016
+date: 8/04/2017
 ---
 
 # Dynamic Dynamic-Programming
