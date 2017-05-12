@@ -10,7 +10,7 @@ date: 12/05/2017
 
 ### The Towers of Hanoi
 
-The towers of hanoi puzzle has existed since 1883, For those unfamiliar with the puzzle it is a puzzle involving rings of increasing radius stacked on pegs. The aim of the game is to move the rings from the first peg to the last, obeying the following rules
+The towers of hanoi puzzle has existed since 1883, For those unfamiliar with the puzzle it is a puzzle involving disks of increasing radius stacked on pegs. The aim of the game is to move the disks from the first peg to the last, obeying the following rules
 
 1. Only one disk can be moved at a time.
 
@@ -40,22 +40,26 @@ Continue this process until you reach the smallest vertex, and then connect all 
 
 ### The Grand Tour
 
-Now we know we have a method of traversing every state of the Hanoi problem, and we know that the state space can be represented in a sierpinskis triangle.
+Now we know we have a method of traversing every state of the Hanoi problem, and we know that the state space can be represented by a Sierpinskis triangle.
 
-Therefore we can write a method to solve the Towers of Hanoi, and adapt it to draw the nth iteration of Sierpinskis triangle.
+Therefore we can write a method to solve the Towers of Hanoi with n disks, and adapt it to draw the nth iteration of Sierpinskis triangle.
 
 I wrote a simple recursive solution to solve the augmented towers problem and then added in some calls to the python "turtle" graphics library to draw the curve
 
 [Code here]({{site.base_url}}/assets/code/hanoi-sierpinskis.py)
 
 3 disks
+
 ![3 Disks]({{site.base_url}}/assets/images/sier1.gif)
 
 4 disks
+
 ![4 Disks]({{site.base_url}}/assets/images/sier2.gif)
 
 7 disks
+
 ![4 Disks]({{site.base_url}}/assets/images/sier3.gif)
 
 8 disks
+
 ![4 Disks]({{site.base_url}}/assets/images/sier4.bmp)
