@@ -5,7 +5,7 @@ title: Vey.ie
 
 # Eoin Davey
 * [CV](https://docs.google.com/document/d/14gWh7T5lzNq0w3aPesylSC-1hQ93iwmKz71yhpBdMfg/edit?usp=sharing)
-* [Github](github.com/EoinDavey)
+* [Github](https://github.com/EoinDavey)
 
 ## About Me  
 
