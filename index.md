@@ -9,8 +9,8 @@ title: Vey.ie
 
 ## About Me  
 
-I'm Eoin, I'm currently studying for my BSc In Computational Thinking (_Mathematics, Computer Science and Philosophy_) in Maynooth University.
-My strengths lie mainly in software development, applied problem solving and mathematics. I'm also the current president of [SocIT](https://www.facebook.com/groups/SocITMaynooth/) and an avid competitive programmer.
+I'm Eoin, I have a BSc In Computational Thinking (_Mathematics, Computer Science and Philosophy_) from Maynooth University.
+My strengths lie mainly in software development, applied problem solving and mathematics. I'm currently working as a software engineer in Arista Networkds, the current president of [SocIT](https://www.facebook.com/groups/SocITMaynooth/) and an avid competitive programmer.
 
 ## Awards
 
