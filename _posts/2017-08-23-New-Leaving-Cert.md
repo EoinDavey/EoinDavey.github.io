@@ -56,7 +56,6 @@ It also gives less points for those taking lower level subjects, encouraging peo
 
 The most controversial change is the lowering of the fail grade from 40% to 30%, meaning you can get 70% of your exam incorrect and still be rewarded.
 
-]
 ## The Simulation
 
 To dig deeper and get some real results from the data I decided to use the avaiable statistics from previous leaving cert years to run a Monte Carlo simulation, rebinning the results into the new bands to get the new points
@@ -114,3 +113,5 @@ The new system is not a drastic change from the old, and comes with advantages a
 Reducing and regularising the bands makes it easier to tell what band you are in, but they have made the points more difficult to calculate by picking multiples of 11 for each band
 
 The new system appears to reward failure by allowing for points for students getting 30-40%, although coupled with the reduced lower level points it could be argued that it's encouraging the adoption of higher level exams
+
+Code used available [here](https://github.com/EoinDavey/LeavingCert_NewPointsAnalysis)
