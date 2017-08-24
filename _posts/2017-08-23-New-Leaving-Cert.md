@@ -6,7 +6,7 @@ date: 23/08/2017
 
 # New Leaving Cert Simulation
 
-There has been a lot of news lately about the new leaving cert grading system and how it stacks up against the old system. Discussion was mostly speculation and theorizing, So I decided to do some analysis of the sytem myself.
+There has been a lot of news lately about the new leaving cert grading system and how it stacks up against the old system. Discussion was mostly speculation and theorizing, So I decided to do some analysis of the system myself.
 
 ## The Old System
 
@@ -58,13 +58,13 @@ The most controversial change is the lowering of the fail grade from 40% to 30%,
 
 ## The Simulation
 
-To dig deeper and get some real results from the data I decided to use the avaiable statistics from previous leaving cert years to run a Monte Carlo simulation, rebinning the results into the new bands to get the new points
+To dig deeper and get some real results from the data I decided to use the available statistics from previous leaving cert years to run a Monte Carlo simulation, re-binning the results into the new bands to get the new points
 
 The department of education provides an excel file with detailed histogram data of global performance in each subject [here](https://www.examinations.ie/?l=en&mc=st&sc=r16)
 
 A = Ardleibheal = Higher level, B = Bonn leibheal = Foundation, G = Gnathleibheal = Lower
 
-Using this data we can use cubic interpolation to derive a continous function to describe the discrete input.
+Using this data we can use cubic interpolation to derive a continuous function to describe the discrete input.
 
 ### Higher Level
 ![Higher Function]({{site.base_url}}/assets/images/higherFunc.png)
@@ -72,7 +72,7 @@ Using this data we can use cubic interpolation to derive a continous function to
 ### Lower Level
 ![Lower Function]({{site.base_url}}/assets/images/lowerFunc.png)
 
-By integrating under the continous functions we can come up with an inverse function mapping the range [0-100] to percentages
+By integrating under the continuous functions we can come up with an inverse function mapping the range [0-100] to percentages
 
 ### Higher Derived Function
 ![Higher Derived Function]({{site.base_url}}/assets/images/higherDerived.png)
@@ -101,7 +101,7 @@ Adding in a check to the code to track the difference between each students scor
 
 The largest increase from old to new system is 222 points for one student, over one third of all points available, and the largest drop recorded is 24 points
 
-The 222 point increas seems way too large, but if you print the actual grade distribution you'll see that its a student scoring 30-40% in all 6 higher level exams, meaning on the old system they would score 0 points, but on the new system they get 222.
+The 222 point increase seems way too large, but if you print the actual grade distribution you'll see that its a student scoring 30-40% in all 6 higher level exams, meaning on the old system they would score 0 points, but on the new system they get 222.
 
 The drop of 24 points comes from any student who does very well in lower level exams but poorly in higher level exams, which mirrors the fact that the points have been reduced for lower level exams this year
 
