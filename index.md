@@ -24,7 +24,7 @@ My strengths lie mainly in software development, applied problem solving and mat
 
 * ### 2016 (_6th year secondary_)
 
-  * Competitor with Team Ireland in the [International Olympiad in Informatics](i2016.ru) in Kazan  
+  * Competitor with Team Ireland in the [International Olympiad in Informatics](https://en.wikipedia.org/wiki/International_Olympiad_in_Informatics) in Kazan  
   * Competed for Ireland in the [CIIC](http://www.oei.es/historico/ciic.htm)  
   * Placed 1st in the All Ireland Collegiate Programming Competition and the All Ireland Programming Olympiad  
   * Spearheaded the team that placed 2nd in the UK & Ireland Programming Competition out of all Irish teams and 26th internationally.  
