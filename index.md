@@ -10,7 +10,7 @@ title: Vey.ie
 ## About Me  
 
 I'm Eoin, I'm studying for a BSc in Computational Thinking (_Mathematics, Computer Science and Philosophy_) from Maynooth University.
-My strengths lie mainly in software development, applied problem solving and mathematics. I'm currently working as a software engineer in Arista Networks, the current president of [SocIT](https://www.facebook.com/groups/SocITMaynooth/) and an avid competitive programmer.
+My strengths lie mainly in software development, applied problem solving and mathematics. I'm the current president of [SocIT](https://www.facebook.com/groups/SocITMaynooth/) and an avid competitive programmer.
 
 ## Awards
 
@@ -43,4 +43,4 @@ My strengths lie mainly in software development, applied problem solving and mat
 
   * Won the Network For Teaching Entrepreneurship's National Innovation and the Sligo Enterprise Board Innovation Award for an App development company  
   * Achieved 3rd place in the senior division of Google's All Ireland programming competion _Call to Code_  
-  * Reached the finals of the Junior Science olympiad  
+  * Reached the finals of the Junior Science Olympiad
