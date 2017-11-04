@@ -25,7 +25,7 @@ Or more visibly, over 1000000000000000000000000000000 strings
 
 And then for each of those strings you would need to check if they contained S, which is another multiplier on how long it will take
 
-In general this apaproach has complexity O(2^N N)
+In general this approach has complexity O(2^N N)
 
 ### How to check if a string contains S
 
@@ -43,8 +43,36 @@ However there is a more interesting approach, anyone who's studied any theoretic
 For those unfamiliar with DFA's, don't let the name scare you off, they're relatively simple machines that take in a string at one end and output YES or NO at the other end.
 
 They're constructed from a system of states and transitions, where each state has a transition saying where you should go next if you read a certain character.
-Whenever you reach the end of the string, you'll finish in some state. Each state has a flag saying whether it is a YES (accept) state or a NO (reject) state. I'll not go into the full detail of them here, as they're often the focus of entire lectures
+Whenever you reach the end of the string, you'll finish in some state. Each state has a flag saying whether it is a YES (accept) state or a NO (reject) state. I'll not go into the full detail of them here, as they're often the focus of entire lecture series
 
-A particularly interesting property of a DFA is that you can construct a DFA that can tell you if a string contains a certain substring S. And importantly, if the substring S has length M, then the DFA only needs M+1 states.
+For example here is a DFA to tell you if a binary string contains an even number of 0s
 
-Importantly for this problem, the graph created by a DFA and its states and transitions, is directed and acyclic
+![DFA 1]({{site.base_url}}/assets/images/DFA_1.png)
+
+You start in the left hand state, if you read a 1 you stay where you are, and if you read a 0 you swap to the other state, this continues until the end of your string, If you are in the "accept" state, (the left state) the DFA accepts the string and you know the string has an even number of 0s, otherwise it rejects and your string has an odd number of 0s
+
+A particularly interesting property of DFAs is that you can construct a DFA that can tell you if a string contains a certain substring S. And importantly, if the substring S has length M, then the DFA only needs M+1 states.
+
+Here is the DFA to detect if a string contains "11", as given by the above example
+
+![DFA 2]({{site.base_url}}/assets/images/DFA_1.png)
+
+If you put in a string, and it ends in the last state, the string contains "11"
+As you can see the DFA has 3 states, which is 1 more than the length of "11"
+
+### Reframing the question
+
+Now that we have a directed graph representing the computation of whether a string contains a substring S, the question of "How many strings contain S" becomes "How many ways can we get from the start state of the graph to the end".
+
+Unfortunately the graph is directed, but it is not acyclic, so there are infinite ways to get the the end node from the start node. But of course we're not interested in every possible way to get from the start to the end, we're only interested in how we can get there in exactly N steps.
+
+We can reformulate our approach as a recursive function.
+If f(s,x) is the number of ways to get to the end state from the state s, in exactly x steps then intuitvely you can formulate f(s,x) as
+
+f(s,x) = f(d(s,0),x-1) + f(d(s,1),x-1)
+
+where d(s,A) is the state you get by following the arrow for A from state s.
+
+The base case of our recursive function is
+
+f(s,0) = 1 if we are at the end state and 0 otherwise
