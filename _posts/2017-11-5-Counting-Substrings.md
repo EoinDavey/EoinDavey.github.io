@@ -11,9 +11,12 @@ I recently encountered a problem which, while easy to define, was deceptively ha
 The problem went as follows.
 *Given an integer N, and a substring S. How many binary strings of length N are there, that contain S?*
 
-So, for example, if asked *How many binary strings of length 3 are there, that contain 11?*, the answer would be 3
-011 110 and 111
-The 5 strings excluded being
+So, for example, if asked *How many binary strings of length 3 are there, that contain 11?*, the answer would be 3.
+
+011 110 and 111.
+
+The 5 strings excluded being.
+
 000, 001 010, 100 and 101
 
 ### Why not just run through all the strings?
@@ -133,4 +136,5 @@ By taking our question about strings and looking at it through a more abstract l
 This approach can of course be extended to strings of any alphabet, not just binary strings, the complexities gain an extra multiplicative factor of the size of the alphabet
 
 I've attached the full program below, including algorithm for building the DFA
+
 [Code here]({{site.base_url}}/assets/code/substringcount.cpp)
