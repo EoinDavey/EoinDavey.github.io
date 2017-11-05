@@ -108,7 +108,7 @@ For example, if our question is "How many strings of length 10 contain 10101 as 
 
 Notice that these functions are mathematically pure, i.e f(s,x) is always the same for the same s and x. So if we have already calculated the function, is there any reason to recalculate it again? Can't we just save the answer and re-use it? Since we know it will be the same every time.
 
-This is exactly what we can do, by employing an approach known as memoization or top-down dynamic programming we can avoid recalculating those functions every time by saving the result of the function into an array of answer, and before evaluating a function call we check the array to see if we've already calculated it. If we have we just re-use the answer we know is correct.
+This is exactly what we can do, by employing an approach known as memoization or top-down dynamic programming we can avoid recalculating those functions every time by saving the result of the function into an array of answers, and before evaluating a function call we check the array to see if we've already calculated it. If we have we just re-use the answer we know is correct.
 
 Here is our new improved function
 ```C++
@@ -131,3 +131,6 @@ So how fast is this algorithm now? Well you can now imagine it as a procedure th
 By taking our question about strings and looking at it through a more abstract lens, we were able to apply methods from theory of computation, graph theory and algorithm optimisation to construct a polynomial time algorithm that is short, easily defined, and requires nothing more complex than arrays
 
 This approach can of course be extended to strings of any alphabet, not just binary strings, the complexities gain an extra multiplicative factor of the size of the alphabet
+
+I've attached the full program below, including algorithm for building the DFA
+[Code here]({{site.base_url}}/assets/code/substringcount.cpp)
