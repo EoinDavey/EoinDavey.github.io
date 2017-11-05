@@ -43,6 +43,6 @@ struct state{
 };
 ```
 
-There are many ways to use this abstracted idea of state to store the DP subproblem solutions more efficiently. For example you could use them as keys in a binary search tree (such as std::unordered_map). This would add a factor of log(#states) to your algorithmic efficiency, but it will ensure that the minimum required memory will be used.
+There are many ways to use this abstracted idea of state to store the DP subproblem solutions more efficiently. For example you could use them as keys in a binary search tree (such as std::map). This would add a factor of log(#states) to your algorithmic efficiency, but it will ensure that the minimum required memory will be used.
 
 Another option is to create or adapt a hashing function for your state data type to allow for amortised O(1) insertion and lookup.
