@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Counting Strings
+title: Counting Binary Superstrings
 date: 5/11/2017
 ---
 
 ## The Problem
 
-I recently encountered a problem which, while easy to understand, was deceptively hard to solve
+I recently encountered a problem which, while easy to define, was deceptively hard to solve
 
 The problem went as follows.
 *Given an integer N, and a substring S. How many binary strings of length N are there, that contain S?*
@@ -129,3 +129,5 @@ So how fast is this algorithm now? Well you can now imagine it as a procedure th
 ### Conclusion
 
 By taking our question about strings and looking at it through a more abstract lens, we were able to apply methods from theory of computation, graph theory and algorithm optimisation to construct a polynomial time algorithm that is short, easily defined, and requires nothing more complex than arrays
+
+This approach can of course be extended to strings of any alphabet, not just binary strings, the complexities gain an extra multiplicative factor of the size of the alphabet
