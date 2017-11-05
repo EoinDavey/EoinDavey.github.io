@@ -10,9 +10,9 @@ date: 8/04/2017
 
 Dynamic Programming (DP) is an incredibly useful paradigm that allows for the solution of many NP-Complete problems in pseudo-polynomial time. By breaking up problems into their subproblems we can solve each subproblem once and store its result, hence removing the need for the computation of overlapping sub-problems.
 
-The main benefit of DP is the tradeoff of memory space vs time. A lot of computation time is saved by storing the results of previous computation. However, most DP applications, especially "bottom up" DP solutions use far more memory than is actually required. As it unknown before runtime what subproblems will need to be solved, the standard approach taught in most colleges and applied by most programmers involves allocating an n-dimensional array that can store the results of all subproblems. This however is unnecessary.
+The main benefit of DP is the trade-off of memory space vs time. A lot of computation time is saved by storing the results of previous computation. However, most DP applications, especially "bottom up" DP solutions use far more memory than is actually required. As it unknown before runtime what subproblems will need to be solved, the standard approach taught in most colleges and applied by most programmers involves allocating an n-dimensional array that can store the results of all subproblems. This however is unnecessary.
 
-Each subproblem in a dp solution is identifed by some group of parameters. By abstracting these groups of parameters to a state data type that can represent and identify each subproblem, we can use more effective data structures than static arrays.
+Each subproblem in a dp solution is identified by some group of parameters. By abstracting these groups of parameters to a state data type that can represent and identify each subproblem, we can use more effective data structures than static arrays.
 
 An example C++ struct for the subset sum problem might be
 
@@ -25,7 +25,7 @@ struct state{
 
 Each subproblem in the DP solution to the subset sum problem is represented by the current element under consideration, and the sum of elements used so far.
 
-By implementing comparators for our data type we can allow it to be used by standard library data structures such as the C++ std::unordered_map
+By implementing comparators for our data type we can allow it to be used by standard library data structures such as the C++ std::map
 
 ```C++
 struct state{
