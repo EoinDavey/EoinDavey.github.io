@@ -14,13 +14,14 @@ My strengths lie mainly in software development, applied problem solving and mat
 
 ## Awards and Achievements
 
-* ### 2017 (_1st year university_)
+* ### 2017 (_1st/2nd year university_)
 
   * 1st in Ireland on [Kattis](https://open.kattis.com)
   * [One of Silicon Republic's top 25 young scientists](https://www.siliconrepublic.com/innovation/25-young-scientist-winners)
   * Top 100 in the world in HackMIT 2017 entry challenge (_65th_)
   * 1st place NUIM, 3rd Place Ireland in Google Hash Code 2017
   * 1st place NUIM, 4th Place overall in National Maths Intevarsity 2017
+  * 2nd place AIB Datahack, AIB's annual national data science competition
   * Elected president of [SocIT](https://www.facebook.com/groups/SocITMaynooth/)
 
 * ### 2016 (_6th year secondary_)
