@@ -14,7 +14,7 @@ My strengths lie mainly in software development, applied problem solving and mat
 
 ## Awards and Achievements
 
-* ### 2018 (_2st/3rd year university_)
+* ### 2018 (_2nd/3rd year university_)
 
   * Turing Award winner for top results in 1st year of Computational Thinking
   * 3rd Place Ireland, 1st Place NUIM at All Ireland Collegiate Programming Competition
