@@ -18,6 +18,7 @@ My strengths lie mainly in software development, applied problem solving and mat
 
   * 3rd place in the world in HackMIT 2018 entry challenge
   * Turing Award winner for top results in 1st year of Computational Thinking
+  * 2nd Place at University of Toronto UTSCode
   * 3rd Place Ireland, 1st Place NUIM at All Ireland Collegiate Programming Competition
   * 1st Place Ireland, Google Hash Code extended round
 
