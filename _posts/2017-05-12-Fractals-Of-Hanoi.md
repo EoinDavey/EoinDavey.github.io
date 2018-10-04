@@ -18,7 +18,7 @@ The towers of hanoi puzzle has existed since 1883, For those unfamiliar with the
 
 3. No disk may be placed on top of a smaller disk.
 
-The most efficient solution to this problem requires 2^n - 1 moves to solve where n is the number of disks
+The most efficient solution to this problem requires $2^n - 1$ moves to solve where n is the number of disks
 
 ![the towers](https://upload.wikimedia.org/wikipedia/commons/0/07/Tower_of_Hanoi.jpeg)
 
