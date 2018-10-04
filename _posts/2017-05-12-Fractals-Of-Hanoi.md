@@ -27,7 +27,7 @@ The most efficient solution to this problem requires $$2^n - 1$$ moves to solve 
 
 There is a slight variant of the Towers of Hanoi puzzle that edits the 2nd rule. Now you may only move a disk from a peg to a directly adjacent peg, so moves between pegs 1 and 2, and between 2 and 3 are allowed, but no longer between 1 and 3.
 
-This new variant is best solved in 3^n - 1 moves. However, there are only 3^n possible arrangments for the Puzzle to be in, therefore the solution to the augmented puzzle must pass through all possible arrangments of the puzzle, without ever going back.
+This new variant is best solved in $$3^n - 1 moves$$. However, there are only 3^n possible arrangments for the Puzzle to be in, therefore the solution to the augmented puzzle must pass through all possible arrangments of the puzzle, without ever going back.
 
 ### State Space Graph
 
@@ -36,8 +36,6 @@ The state space of the Hanoi Problem can be constructed from small self similar 
 Next break each vertex up into three more vertices, where each vertex represents the different position of the 2nd biggest disk, given the fixed position of the largest.
 
 Continue this process until you reach the smallest vertex, and then connect all states together that are reachable by moving one disk. Its clear to see what you've constructed is a Sierpinskis Triangle
-
-\\(2^n\\)
 
 ![example](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Tower_of_Hanoi-3.svg/660px-Tower_of_Hanoi-3.svg.png)
 
