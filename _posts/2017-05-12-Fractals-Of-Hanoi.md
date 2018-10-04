@@ -19,7 +19,7 @@ The towers of hanoi puzzle has existed since 1883, For those unfamiliar with the
 
 3. No disk may be placed on top of a smaller disk.
 
-The most efficient solution to this problem requires $2^n - 1$ moves to solve where n is the number of disks
+The most efficient solution to this problem requires $$2^n - 1$$ moves to solve where n is the number of disks
 
 ![the towers](https://upload.wikimedia.org/wikipedia/commons/0/07/Tower_of_Hanoi.jpeg)
 
@@ -36,6 +36,8 @@ The state space of the Hanoi Problem can be constructed from small self similar 
 Next break each vertex up into three more vertices, where each vertex represents the different position of the 2nd biggest disk, given the fixed position of the largest.
 
 Continue this process until you reach the smallest vertex, and then connect all states together that are reachable by moving one disk. Its clear to see what you've constructed is a Sierpinskis Triangle
+
+\\(2^n\\)
 
 ![example](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Tower_of_Hanoi-3.svg/660px-Tower_of_Hanoi-3.svg.png)
 
