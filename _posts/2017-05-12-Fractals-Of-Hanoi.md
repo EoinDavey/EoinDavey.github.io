@@ -2,6 +2,7 @@
 layout: default
 title: Fractals Of Hanoi 
 date: 12/05/2017
+mathjax: true
 ---
 
 # Towers of Hanoi and Sierpinskis Triangle
