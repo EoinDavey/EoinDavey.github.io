@@ -14,9 +14,9 @@ The example language I will be parsing is boolean formulas, e.g. $$(A \land B) \
 
 Parsing boolean formulas will allow us to write programs to evaluate our expressions, generate truth tables, convert to normal forms etc.
 
-The syntax we will be using is C-style syntax, e.g. \& for boolean and, ! for negation and \| for or. We will also use -> to represent implication.
+The syntax we will be using is C-style syntax, e.g. & for boolean and, ! for negation and \| for or. We will also use -> to represent implication.
 
-An example expression in our syntax is A -> (B -> ((B \& A) \& (B \| !A))).
+An example expression in our syntax is A -> (B -> ((B & A) & (B \| !A))).
 
 ## Defining our grammar
 
@@ -61,7 +61,7 @@ For example in a parser for Java, the lexer will take the sequence of characters
 In our case all we really need to do is ignore whitespace.  
 We want to support a function to get the next token, Python generators are perfect for this task.  
 Our lexer is then simply
-```Python
+```python
 def lexer(s):
     for c in s:
         if c==" ":
@@ -74,7 +74,7 @@ def lexer(s):
 ### Syntax tree
 We will need a class to represent the nodes of our Syntax Tree.  
 Each operation has at most 2 parameters, so our tree is a binary tree. we define our AST nodes as follows then  
-```Python
+```python
 class Node:
     def __init__(self, left, right, name):
         self.left=left
@@ -82,7 +82,7 @@ class Node:
         self.name=name
 ```
 At this point we should also define a helper function to print our syntax tree
-```Python
+```python
 def pr(node):
     a = "("
     if node.left!=None:
@@ -95,7 +95,7 @@ def pr(node):
 ```
 ### Parser
 We start by defining a new class for our parser
-```Python
+```python
 class parser:
     def __init__(self, s):
         self.lex = lexer(s)
@@ -104,7 +104,7 @@ class parser:
 This sets up our lexer and gets our first token  
 Next we're going to define some helper functions, that will handle the consumption of tokens for us
 First an accept function
-```Python
+```python
 class parser:
     ...
     def accept(self, c):
@@ -115,14 +115,14 @@ class parser:
 ```
 This function will consume a token and return True if it is the token we are looking for, otherwise it will return False.  
 We also define a very similar function expect
-```Python
+```python
 class parser:
     ...
     def expect(self, c):
         if self.current == c:
             self.current = next(self.lex)
             return True
-                print "Unexpected character", self.current, "expected", c
+        print "Unexpected character", self.current, "expected", c
         return False
 ```
 This operates almost exactly like accept, except it prints an error if we do not get what we expect
@@ -131,7 +131,7 @@ So far all we have written is standard boilerplate for a recursive descent parse
 Lets write our functions in the same order as we defined our grammar.  
 
 First our variable literals, we write
-```Python
+```python
 class parser:
     ...
     def Lit(self):
@@ -146,7 +146,7 @@ class parser:
 Amazingly this will be our most complex function. All it does is read the next character, if it's a capital letter, return the AST node for that, otherwise throw an error. At the moment we will ignore the parentheses part of our syntax, and add it at the end
 
 Next lets do our negation rule. Neg ::= Lit | ! Lit
-```Python
+```python
 class parser:
     ...
     def Neg(self):
@@ -162,7 +162,7 @@ I'm sure you can see how we are essentially just writing code that exactly match
 This pattern continues with our Conj and Disj functions, which just match the rules  
 Disj ::= Conj | Conj '|' Disj  
 Conj ::= Neg | Neg & Conj  
-```Python
+```python
 class parser:
     ...
     def Disj(self):
@@ -187,7 +187,7 @@ Again it's apparent how these functions just match their respective recursive ru
 At this point you can see why our grammar rules are right recursive, as if the first call of our function was a call to itself it was recurse forever.
 
 The only things left to do are to add our Impl rule, and to add the parentheses logic to Lit as follows
-```Python
+```python
 class parser:
     ...
     def Impl(self):
@@ -209,7 +209,7 @@ class parser:
         ...
 ```
 And with that, our parser is complete. Lets add some logic to run the parser and give it a test  
-```Python
+```python
 if __name__ == "__main__":
     p = parser(raw_input())
     tree = p.Impl()
