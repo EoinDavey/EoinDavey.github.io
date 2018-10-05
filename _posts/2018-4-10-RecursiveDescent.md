@@ -227,4 +227,4 @@ Enter a boolean formula: !A -> B | A
 As we can see, our parser parsed our expression correctly, with the correct operator precedence.  
 Success!
 
-The finished parser can be downloaded ![here]({{site.base_url}}/assets/code/parser.py)
+The finished parser can be downloaded [here]({{site.base_url}}/assets/code/parser.py)
