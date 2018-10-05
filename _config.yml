@@ -6,6 +6,7 @@ title: Vey.ie
 description: Problem solver/creator. CS/Maths/Philosophy Undergrad student @ NUIM, Ireland
 
 markdown: kramdown
+highlighter: rouge
 
 gems:
   - jekyll-sitemap

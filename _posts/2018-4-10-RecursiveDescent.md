@@ -14,9 +14,9 @@ The example language I will be parsing is boolean formulas, e.g. $$(A \land B) \
 
 Parsing boolean formulas will allow us to write programs to evaluate our expressions, generate truth tables, convert to normal forms etc.
 
-The syntax we will be using is C-style syntax, e.g. \& for boolean and, ! for negation and | for or. We will also use -> to represent implication.
+The syntax we will be using is C-style syntax, e.g. \& for boolean and, ! for negation and \| for or. We will also use -> to represent implication.
 
-An example expression in our syntax is A -> (B -> ((B \& A) \& (B | !A))).
+An example expression in our syntax is A -> (B -> ((B \& A) \& (B \| !A))).
 
 ## Defining our grammar
 
@@ -55,11 +55,11 @@ Either way of writing this technically defines the same grammar, but it will bec
 
 ## Writing our parser
 ### Lexer
-Before we start our parser we should write a lexer.
-A lexers job is to take the input string and break it into tokens that the parser understands.
-For example in a parser for Java, the lexer will take the sequence of characters [p,r,i,v,a,t,e] and output a PRIVATE token, to make the parsers job easier.
-In our case all we really need to do is ignore whitespace.
-We want to support a function to get the next token, Python generators are perfect for this task.
+Before we start our parser we should write a lexer.  
+A lexers job is to take the input string and break it into tokens that the parser understands.  
+For example in a parser for Java, the lexer will take the sequence of characters [p,r,i,v,a,t,e] and output a PRIVATE token, to make the parsers job easier.  
+In our case all we really need to do is ignore whitespace.  
+We want to support a function to get the next token, Python generators are perfect for this task.  
 Our lexer is then simply
 ```Python
 def lexer(s):
@@ -72,8 +72,8 @@ def lexer(s):
 
 ```
 ### Syntax tree
-We will need a class to represent the nodes of our Syntax Tree.
-Each operation has at most 2 parameters, so our tree is a binary tree. we define our AST nodes as follows then
+We will need a class to represent the nodes of our Syntax Tree.  
+Each operation has at most 2 parameters, so our tree is a binary tree. we define our AST nodes as follows then  
 ```Python
 class Node:
     def __init__(self, left, right, name):
@@ -101,7 +101,7 @@ class parser:
         self.lex = lexer(s)
         self.current = next(self.lex)
 ```
-This sets up our lexer and gets our first token
+This sets up our lexer and gets our first token  
 Next we're going to define some helper functions, that will handle the consumption of tokens for us
 First an accept function
 ```Python
@@ -113,7 +113,7 @@ class parser:
             return True
         return False
 ```
-This function will consume a token and return True if it is the token we are looking for, otherwise it will return False.
+This function will consume a token and return True if it is the token we are looking for, otherwise it will return False.  
 We also define a very similar function expect
 ```Python
 class parser:
@@ -127,8 +127,8 @@ class parser:
 ```
 This operates almost exactly like accept, except it prints an error if we do not get what we expect
 
-So far all we have written is standard boilerplate for a recursive descent parser, now we start writing the functions for our syntax and we see how easy they are to write.
-Lets write our functions in the same order as we defined our grammar.
+So far all we have written is standard boilerplate for a recursive descent parser, now we start writing the functions for our syntax and we see how easy they are to write.  
+Lets write our functions in the same order as we defined our grammar.  
 
 First our variable literals, we write
 ```Python
@@ -157,11 +157,11 @@ class parser:
             return Node(None, l, "not")
         return self.Lit()
 ```
-I'm sure you can see how we are essentially just matching our recursively defined rules.
+I'm sure you can see how we are essentially just writing code that exactly matches our recursively defined rules.
 
-This pattern continues with our Conj and Disj functions, which just match the rules
-Disj ::= Conj | Conj '|' Disj
-Conj ::= Neg | Neg & Conj
+This pattern continues with our Conj and Disj functions, which just match the rules  
+Disj ::= Conj | Conj '|' Disj  
+Conj ::= Neg | Neg & Conj  
 ```Python
 class parser:
     ...
@@ -183,7 +183,7 @@ class parser:
             return Node(l, r, "and")
         return l
 ```
-Again it's apparent how these functions just match their respective recursive rules with some boilerplate error checking.
+Again it's apparent how these functions just match their respective recursive rules with some boilerplate error checking.  
 At this point you can see why our grammar rules are right recursive, as if the first call of our function was a call to itself it was recurse forever.
 
 The only things left to do are to add our Impl rule, and to add the parentheses logic to Lit as follows
@@ -208,7 +208,7 @@ class parser:
             return None
         ...
 ```
-And with that, our parser is complete. Lets add some logic to run the parser and give it a test
+And with that, our parser is complete. Lets add some logic to run the parser and give it a test  
 ```Python
 if __name__ == "__main__":
     p = parser(raw_input())
@@ -224,5 +224,5 @@ eoin$ python parser.py
 Enter a boolean formula: !A -> B | A  
 (( not ( A )) implies (( B ) or ( A )))
 ```
-As we can see, our parser parsed our expression correctly, with the correct operator precedence.
+As we can see, our parser parsed our expression correctly, with the correct operator precedence.  
 Success!
