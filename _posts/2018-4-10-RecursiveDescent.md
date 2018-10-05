@@ -237,3 +237,36 @@ As we can see, our parser parsed our expression correctly, with the correct oper
 Success!
 
 The finished parser can be downloaded [here]({{site.base_url}}/assets/code/parser.py)
+
+## Example application
+We can then write a quick script to use our parser to evaluate boolean formulas like so
+```python
+from parser import parser
+
+valMap = {}
+def ev(node):
+    if node.name=="not":
+        return not ev(node.right)
+    if node.name=="and":
+        return ev(node.left) and ev(node.right)
+    if node.name=="or":
+        return ev(node.left) or ev(node.right)
+    if node.name=="implies":
+        return not ev(node.left) or ev(node.right)
+    if node.name not in valMap:
+        valMap[node.name] = raw_input("Truth value for %s [T/F]: " % node.name)=='T'
+    return valMap[node.name]
+
+p = parser(raw_input("Enter a boolean formula: ")).Impl()
+if p != None:
+    print ev(p)
+```
+Which works perfectly
+```
+eoin$ python evaluator.py 
+Enter a boolean formula: A -> (B & C)
+Truth value for A [T/F]: T
+Truth value for B [T/F]: T
+Truth value for C [T/F]: T
+True
+```
