@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Writing a simple recursive descent parser
-date: 17/3/2018
+date: 4/10/2018
 mathjax: true
 ---
 
@@ -14,7 +14,7 @@ The example language I will be parsing is boolean formulas, e.g. $$(A \land B) \
 
 Parsing boolean formulas will allow us to write programs to evaluate our expressions, generate truth tables, convert to normal forms etc.
 
-The syntax we will be using is C-style syntax, e.g. & for boolean and, ! for negation and | for or. We will also use -> to represent implication.
+The syntax we will be using is C-style syntax, e.g. \& for boolean and, ! for negation and | for or. We will also use -> to represent implication.
 
 An example expression in our syntax is A -> (B -> ((B \& A) \& (B | !A))).
 
@@ -25,31 +25,31 @@ We will define our syntax using the following [context free grammar](https://en.
 
 A context free grammar can be though of defining our grammar recursively, and the way we define our recursion defines our operator precedence rules.
 
-First we define our variable literals, we want to use capital Latin characters to stand for variables, so we add a rule
+First we define our variable literals, we want to use capital Latin characters to stand for variables, so we add a rule  
 Lit ::= [A-Z]
 
-Our negation operator "binds tightest" meaning it has the highest precedence, so we add a rule like so
-Neg ::= Lit | ! Lit
+Our negation operator "binds tightest" meaning it has the highest precedence, so we add a rule like so  
+Neg ::= Lit | ! Lit  
 Which means the Neg rule is either a literal, or a negated literal
 
-Next highest precedence is our & symbol for conjunctions. We add a rule to add these.
-Conj ::= Neg | Neg & Conj
+Next highest precedence is our & symbol for conjunctions. We add a rule to add these.  
+Conj ::= Neg | Neg & Conj  
 This means that a Conj term is either a Neg, or a Neg followed by an & and another Conj.
 
-Continuing this pattern we get
-Impl ::= Disj | Disj -> Impl
-Disj ::= Conj | Conj '|' Disj
-Conj ::= Neg  | Neg & Conj
-Neg ::= Lit | ! Lit
-Lit ::= [A-Z]
+Continuing this pattern we get  
+Impl ::= Disj | Disj -> Impl  
+Disj ::= Conj | Conj '|' Disj  
+Conj ::= Neg  | Neg & Conj  
+Neg ::= Lit | ! Lit  
+Lit ::= [A-Z]  
 
-This grammar covers any expression and establishes operator precedence.
-However sometimes we want to add brackets to force our own operator precedence, so let's tweak the literal rule to allow this.
-Lit ::= [A-Z] | ( Impl )
+This grammar covers any expression and establishes operator precedence.  
+However sometimes we want to add brackets to force our own operator precedence, so let's tweak the literal rule to allow this.  
+Lit ::= [A-Z] | ( Impl )  
 So a literal is now a variable, or a whole new expression in brackets.
 
-Notice that in each rule above, any self-recursion is on the right hand side.
-i.e. The rule is Conj ::= Neg | Neg & Conj, not Conj ::= Neg | Conj & Neg.
+Notice that in each rule above, any self-recursion is on the right hand side.  
+i.e. The rule is Conj ::= Neg | Neg & Conj, not Conj ::= Neg | Conj & Neg.  
 Either way of writing this technically defines the same grammar, but it will become apparent why we write our rules "right recursive" when we start writing our parser.
 
 
