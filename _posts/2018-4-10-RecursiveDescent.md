@@ -7,7 +7,7 @@ mathjax: true
 
 # Writing a simple recursive descent parser in Python
 
-Recursive descent parsing is a simple, powerful and expressive way to quickly and effectively create parsers. While not the fastest or most space efficient method for parsing, it finds it advantages in ease of writing, and ease of understanding.
+Recursive descent parsing is a simple, powerful and expressive way to quickly and effectively create parsers. While not the fastest or most efficient method for parsing, it finds it advantages in ease of writing, and ease of understanding.
 
 I'm going to quickly cover the basics of writing a simple recursive descent parser in Python.
 The example language I will be parsing is boolean formulas, e.g. $$(A \land B) \implies B$$.
@@ -226,3 +226,5 @@ Enter a boolean formula: !A -> B | A
 ```
 As we can see, our parser parsed our expression correctly, with the correct operator precedence.  
 Success!
+
+The finished parser can be downloaded ![here]({{site.base_url}}/assets/code/parser.py)
