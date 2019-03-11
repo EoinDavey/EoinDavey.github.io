@@ -10,9 +10,14 @@ title: Vey.ie
 ## About Me  
 
 I'm studying for a BSc in Computational Thinking (_Mathematics, Computer Science and Philosophy_) from Maynooth University. I currently study in the University of Toronto as an exchange student.
-My strengths lie mainly in software development, applied problem solving and mathematics. I'm the former president of [SocIT](https://www.facebook.com/groups/SocITMaynooth/) and an avid competitive programmer.
+My strengths lie mainly in software development, applied problem solving and mathematics. I'm the former president of [MU Computer Science Society](https://www.facebook.com/MUCSSoc/) and an avid competitive programmer.
 
 ## Awards and Achievements
+
+* ### 2019 (_3rd/4th year university_)
+  * 2nd Place Ireland, 1st Place NUIM at All Ireland Collegiate Programming Competition
+  * Cook Award winner for top results in 2nd year of Computational Thinking
+  * McMahon Prize for Penultimate Year Mathematics
 
 * ### 2018 (_2nd/3rd year university_)
 
