@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Redirecting</title>
+<script>
+    const redirURL = 'https://us-central1-goto-241220.cloudfunctions.net/redir'
+    window.addEventListener('load', function () {
+        const s = window.location.search
+        window.location.replace(redirURL + s)
+    }, false);
+</script>
+</head>
+</html>
