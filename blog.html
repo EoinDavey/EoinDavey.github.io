@@ -1,4 +1,5 @@
 ---
+
 layout: default
 title: Blog
 ---
@@ -6,6 +7,8 @@ title: Blog
 <h2> Blog </h2>
 <ul>
     {% for post in site.posts %}
+        {% unless post.hide %}
         <li><a href="{{ post.url }}" title="{{ post.title }}">{{ post.title }}</a></li>
+        {% endunless %}
     {% endfor %}
 </ul>
