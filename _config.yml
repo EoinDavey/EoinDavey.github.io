@@ -1,9 +1,9 @@
-theme: jekyll-theme-cayman
+theme: jekyll-theme-dinky
 future: false
 
 name: Vey.ie
 title: Vey.ie
-description: Problem solver/creator. CS/Maths/Philosophy Undergrad student @ NUIM, Ireland
+description: Eoin Davey. Problem solver/creator. CS/Maths/Philosophy Undergrad student @ NUIM, Ireland
 
 markdown: kramdown
 highlighter: rouge

@@ -2,41 +2,46 @@
 layout: default
 title: Vey.ie
 ---
-
 # Eoin Davey
-* [CV](https://docs.google.com/document/d/14gWh7T5lzNq0w3aPesylSC-1hQ93iwmKz71yhpBdMfg/edit?usp=sharing)
-* [Github](https://github.com/EoinDavey)
 
 ## About Me  
 
 I'm studying for a BSc in Computational Thinking (_Mathematics, Computer Science and Philosophy_) from Maynooth University. I currently study in the University of Toronto as an exchange student.
 My strengths lie mainly in software development, applied problem solving and mathematics. I'm the former president of [MU Computer Science Society](https://www.facebook.com/MUCSSoc/) and an avid competitive programmer.
 
+## Recent posts
+
+{%- assign rec = site.posts | where_exp: "post","post.hide != true" -%}
+{% for post in rec limit: 3 %}
+* [{{post.title}}]({{post.url}})
+{%- endfor %}
+
 ## Awards and Achievements
 
 * ### 2019 (_3rd/4th year university_)
-  * 2nd Place Ireland, 1st Place NUIM at All Ireland Collegiate Programming Competition
-  * Cook Award winner for top results in 2nd year of Computational Thinking
-  * McMahon Prize for Penultimate Year Mathematics
+  * Top 50 in the world in HackMIT 2019 entry challenge.
+  * 2nd Place Ireland, 1st Place NUIM at All Ireland Collegiate Programming Competition.
+  * Cook Award winner for top results in 2nd year of Computational Thinking.
+  * McMahon Prize for Penultimate Year Mathematics.
 
 * ### 2018 (_2nd/3rd year university_)
 
-  * 3rd place in the world in HackMIT 2018 entry challenge
-  * Turing Award winner for top results in 1st year of Computational Thinking
-  * 2nd Place at University of Toronto UTSCode
-  * 3rd Place Ireland, 1st Place NUIM at All Ireland Collegiate Programming Competition
-  * 1st Place Ireland, Google Hash Code extended round
+  * 3rd place in the world in HackMIT 2018 entry challenge.
+  * Turing Award winner for top results in 1st year of Computational Thinking.
+  * 2nd Place at University of Toronto UTSCode.
+  * 3rd Place Ireland, 1st Place NUIM at All Ireland Collegiate Programming Competition.
+  * 1st Place Ireland, Google Hash Code extended round.
 
 * ### 2017 (_1st/2nd year university_)
 
-  * 1st in Ireland on [Kattis](https://open.kattis.com)
-  * Highest points entrant to NUIM
-  * [One of Silicon Republic's top 25 young scientists](https://www.siliconrepublic.com/innovation/25-young-scientist-winners)
-  * Top 100 in the world in HackMIT 2017 entry challenge (_65th_)
-  * 2nd place AIB Datahack, AIB's annual national data science competition
-  * 3rd Place Ireland, 1st place NUIM in Google Hash Code 2017
-  * 4th place Ireland, 1st place NUIM in National Maths Intevarsity 2017
-  * Elected president of [SocIT](https://www.facebook.com/groups/SocITMaynooth/)
+  * 1st in Ireland on [Kattis](https://open.kattis.com).
+  * Highest points entrant to NUIM.
+  * [One of Silicon Republic's top 25 young scientists](https://www.siliconrepublic.com/innovation/25-young-scientist-winners).
+  * Top 100 in the world in HackMIT 2017 entry challenge (_65th_).
+  * 2nd place AIB Datahack, AIB's annual national data science competition.
+  * 3rd Place Ireland, 1st place NUIM in Google Hash Code 2017.
+  * 4th place Ireland, 1st place NUIM in National Maths Intevarsity 2017.
+  * Elected president of [SocIT](https://www.facebook.com/groups/SocITMaynooth/).
 
 * ### 2016 (_6th year secondary_)
 
