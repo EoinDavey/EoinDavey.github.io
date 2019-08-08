@@ -15,6 +15,7 @@ My strengths lie mainly in software development, applied problem solving and mat
 {% for post in rec limit: 3 %}
 * [{{post.title}}]({{post.url}})
 {%- endfor %}
+* [**All Posts**]({{site.base_url}}/blog)
 
 ## Awards and Achievements
 
