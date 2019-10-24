@@ -20,6 +20,7 @@ My strengths lie mainly in software development, applied problem solving and mat
 ## Awards and Achievements
 
 * ### 2019 (_3rd/4th year university_)
+  * 3rd in Europe and 53rd worldwide in the [IEEEXtreme](https://IEEEXtreme.org) Programming Competition.
   * Top 50 in the world in HackMIT 2019 entry challenge.
   * 2nd Place Ireland, 1st Place NUIM at All Ireland Collegiate Programming Competition.
   * Cook Award winner for top results in 2nd year of Computational Thinking.
