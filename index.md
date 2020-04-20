@@ -6,7 +6,7 @@ title: Vey.ie
 
 ## About Me  
 
-I'm studying for a BSc in Computational Thinking (_Mathematics, Computer Science and Philosophy_) from Maynooth University. I currently study in the University of Toronto as an exchange student.
+I'm studying for a BSc in Computational Thinking (_Mathematics, Computer Science and Philosophy_) from Maynooth University. I'm a past intern at Google and Arista Networks, returning to Google in July 2020.
 My strengths lie mainly in software development, applied problem solving and mathematics. I'm the former president of [MU Computer Science Society](https://www.facebook.com/MUCSSoc/) and an avid competitive programmer.
 
 ## Recent posts
