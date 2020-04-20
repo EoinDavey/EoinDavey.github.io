@@ -2,7 +2,6 @@
 layout: default
 title: Graphs, Topology and the Game of Life
 date: 13/04/2020
-hide: true
 mathjax: true
 ---
 
@@ -48,6 +47,9 @@ Every cell still has eight neighbours, so lets run a simulation with the same ru
 
 (You can play with this simulation in *Setanta* [here](https://try-setanta.ie/editor/EhEKBlNjcmlwdBCAgICg5KKGCg?fbclid=IwAR0J2_cz04JY8A6VmzTAjUxauOGgzR9ld5iY7C4vJ-uvVXzc9D0hrr-HZ_s))
 
+You could imagine how this idea could be used to consider cellular automata in all sorts of wile and wonderful situations. You could have a cellular automata with the structure of the road network of your respective country, or construct a graph of a population, with edges for people who regularly come into contact, and use it to do simple disease modelling, the list goes on.
+
+There is another area of mathematics that's all about neighbourhoods, and in fact [is closely related to graph theory](https://en.wikipedia.org/wiki/Gauss%E2%80%93Bonnet_theorem).
 ## Topology
 
 Topology is often called *rubber sheet geometry*, most people understand it as the `doughnuts = coffee cup` kinda maths, the study of what shapes are functionally equivalent if you're allowed to stretch'em and squish'em.
@@ -63,3 +65,19 @@ Formally speaking a topology $$ T $$ on some set $$ X $$ is a collection of subs
 For example, on the 2d-plane, we could call any circle around a point a neighbourhood of that point.
 
 The way we describe the neighbourhoods tells us then how we can stretch and squish our shapes, we can do whatever we want without ripping or tearing up our neighbourhoods (roughly).
+
+So what can topology tell us about cellular automata? One of the first thing that we can look at is what structures can we represent with real objects? Which cellular automata can be physically put into 2D space, or 3D space?
+
+## Pacman's game
+
+The world of pacman is a world where going out the left side brings us back to the right side, and going out on the top brings us back at the bottom. We could represent this with a graph by connecting the *top* and *bottom* vertices, and the *left* and *right* vertices, then connect the others in the usual fashion.
+
+Using the game of life [glider](https://en.wikipedia.org/wiki/Glider_(Conway%27s_Life)) we can watch this wrap around behaviour:
+
+![Torus Glider](/assets/images/graphs-top-gol/glider-torus.gif)
+
+Can we represent this in a real physical space? This is a well explored topic in topology, and the answer is yes. Imagine taking a piece of paper, we want to join the left and right sides, and the top and bottom. First we wrap the piece of paper into a cylinder to join the left and right sides, then we can twist the piece of paper around to join the top and the bottom; What we're left with is a doughnut (a torus).
+
+![Torus](/assets/images/graphs-top-gol/torus.png)
+
+This means we can embed our pacman world game of life simulation into the real world. You can see this in action [here](https://www.youtube.com/watch?v=c3XjApe8Gyw) or [here](https://www.youtube.com/watch?v=lxIeaotWIks).
