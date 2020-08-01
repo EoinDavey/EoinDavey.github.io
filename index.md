@@ -6,8 +6,9 @@ title: Vey.ie
 
 ## About Me  
 
-I'm a recent graduate with a BSc in Computational Thinking (_Mathematics, Computer Science and Philosophy_) from Maynooth University. I'm a past intern at Google and Arista Networks, returning to Google in July 2020.
+I'm a recent graduate with a BSc in Computational Thinking (_Mathematics, Computer Science and Philosophy_) from Maynooth University currently working in Google Dublin as a Software Engineer in Site Reliability Engineering.
 My strengths lie mainly in software development, applied problem solving and mathematics. I'm the former president of [MU Computer Science Society](https://www.facebook.com/MUCSSoc/) and an avid competitive programmer.
+I'm the developer and maintainer of the [Setanta programming language](https://try-setanta.ie) and the [tsPEG parser generator](https://github.com/EoinDavey/tsPEG).
 
 ## Recent posts
 
@@ -18,6 +19,12 @@ My strengths lie mainly in software development, applied problem solving and mat
 * [**All Posts**]({{site.base_url}}/blog)
 
 ## Awards and Achievements
+
+* ### 2020 (_4th year university_)
+  * De Brún prize for outstanding performance in final year Pure Mathematics.
+  * McMahon Prize for outstanding penultimate year maths results.
+  * Highest final year project grade ever awarded by Maynooth CS Department.
+  * Graduated with a 1st class honours BSc in Computational Thinking. (92.3% overall)
 
 * ### 2019 (_3rd/4th year university_)
   * 3rd in Europe and 53rd worldwide in the [IEEEXtreme](https://IEEEXtreme.org) Programming Competition.
