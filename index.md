@@ -21,6 +21,8 @@ I'm the developer and maintainer of the [Setanta programming language](https://t
 ## Awards and Achievements
 
 * ### 2020 (_4th year university_)
+  * Chomsky prize for best results in final year Computational Thinking.
+  * Microsoft prize for best final year project in Computer Science.
   * De Brún prize for outstanding performance in final year Pure Mathematics.
   * McMahon Prize for outstanding penultimate year maths results.
   * Highest final year project grade ever awarded by Maynooth CS Department.
