@@ -37,7 +37,7 @@ In Conway's game of life, neighbours of a cell are all the 8 surrounding cells, 
 
 Each cell has 8 lines coming from it, connecting to its 8 surrounding neighbours.
 
-Now that we've take away the grid, we can start changing things up, we can start adding lines and removing lines all we want. We could use this to represent any simple structure we could think of, for example, we could consider a 2D grid, but only connect cells that a chess knight can jump between; We get this much more complex looking graph:
+Now that we've taken away the grid, we can start changing things up, we can start adding lines and removing lines all we want. We could use this to represent any simple structure we could think of, for example, we could consider a 2D grid, but only connect cells that a chess knight can jump between; We get this much more complex looking graph:
 
 ![Knight graph](/assets/images/graphs-top-gol/knight-graph.png)
 
@@ -47,7 +47,7 @@ Every cell still has eight neighbours, so lets run a simulation with the same ru
 
 (You can play with this simulation in *Setanta* [here](https://try-setanta.ie/editor/EhEKBlNjcmlwdBCAgICg5KKGCg?fbclid=IwAR0J2_cz04JY8A6VmzTAjUxauOGgzR9ld5iY7C4vJ-uvVXzc9D0hrr-HZ_s))
 
-You could imagine how this idea could be used to consider cellular automata in all sorts of wile and wonderful situations. You could have a cellular automata with the structure of the road network of your respective country, or construct a graph of a population, with edges for people who regularly come into contact, and use it to do simple disease modelling, the list goes on.
+You could imagine how this idea could be used to consider cellular automata in all sorts of wild and wonderful situations. You could have a cellular automata with the structure of the road network of your respective country, or construct a graph of a population, with edges for people who regularly come into contact, and use it to do simple disease modelling, the list goes on.
 
 There is another area of mathematics that's all about neighbourhoods, and in fact [is closely related to graph theory](https://en.wikipedia.org/wiki/Gauss%E2%80%93Bonnet_theorem).
 ## Topology
