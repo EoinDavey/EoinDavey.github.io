@@ -81,3 +81,28 @@ Can we represent this in a real physical space? This is a well explored topic in
 ![Torus](/assets/images/graphs-top-gol/torus.png)
 
 This means we can embed our pacman world game of life simulation into the real world. You can see this in action [here](https://www.youtube.com/watch?v=c3XjApe8Gyw) or [here](https://www.youtube.com/watch?v=lxIeaotWIks).
+
+### Side note
+
+You might be familiar with the mathematician John Nash, subject of the book and movie "A Beautiful
+Mind". He's most famous for winning the Nobel prize for Economics, but some of his breakthrough work
+in topology gives rise to a fascinating way of embedding the torus shown above in 3d space. The
+details are outside the scope of this post. I just think the picture is fascinating.
+
+![Nash torus](/assets/images/graphs-top-gol/nash-torus.jpg)
+
+### Topology vs Graphs?
+
+Both topology and graph theory deal with neighbourhoods, so what's the difference? What can topology
+give us that graph theory can't.
+
+The key detail here is that, unlike in graph theory, neighbourhoods in topology points (_usually_)
+have infinite neighbourhoods, that range from infinitesimally small to infinitely large, and vary
+continuously between. Graph theory however is stuck with just the one definition of neighbourhood.
+
+Breaking free from this discrete viewpoint, we can define so called "continuous spatial automata",
+which are cellular automata that aren't strictly limited to some discrete set of locations, instead
+we can have cells at infinite points, imagine that each real number on the number line is a distinct
+cell. The state of these cells can then be varied over time just like with our original cellular
+automata. This can be used to simulate much more complex systems, such as the spread of heat over a
+surface.
