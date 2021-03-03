@@ -17,7 +17,7 @@
     <div class="wrapper">
       <header>
           <h1 class="header"><a href="/">{{ site.title | default: site.github.repository_name }}</a></h1>
-        <p class="header">{{ site.description | default: site.github.project_tagline }}</p>
+        <p class="header">{{ site.description | default: site.github.project_tagline | newline_to_br }}</p>
 
         <ul>
           {% if site.show_downloads %}

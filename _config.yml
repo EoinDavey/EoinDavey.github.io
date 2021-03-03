@@ -3,7 +3,12 @@ future: false
 
 name: Vey.ie
 title: Vey.ie
-description: Eoin Davey. Problem solver/creator. CS/Maths/Philosophy Undergrad student @ NUIM, Ireland
+description: |
+    Eoin Davey.
+    Problem solver/creator.
+    SRE @ Google.
+    BSc. Computational Thinking.
+    Éireannach.
 
 markdown: kramdown
 highlighter: rouge
