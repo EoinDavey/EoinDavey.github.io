@@ -6,13 +6,12 @@ title: Vey.ie
 
 ## About Me
 
-I'm a recent graduate with a BSc in Computational Thinking (_Mathematics, Computer Science and
-Philosophy_) from Maynooth University currently working in Google Dublin as a Software Engineer in
-Site Reliability Engineering.  My strengths lie mainly in software development, applied problem
-solving and mathematics. I'm the former president of [MU Computer Science
-Society](https://www.facebook.com/MUCSSoc/) and once an avid competitive programmer. I'm the
-developer and maintainer of the [Setanta programming language](https://try-setanta.ie) and the
-[tsPEG parser generator](https://github.com/EoinDavey/tsPEG).
+I'm an MSc. Mathematics student at the University of Amsterdam with a BSc in Computational Thinking
+from Maynooth University. I previously worked at Google Dublin as a Software Engineer in Site
+Reliability Engineering. My strengths lie mainly in software development, applied problem solving
+and mathematics. Once an avid competitive programmer. I'm the developer and maintainer of the
+[Setanta programming language](https://try-setanta.ie) and the [tsPEG parser
+generator](https://github.com/EoinDavey/tsPEG).
 
 ## Recent posts
 
