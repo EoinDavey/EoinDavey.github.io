@@ -4,11 +4,10 @@ future: false
 name: Vey.ie
 title: Vey.ie
 description: |
-    Eoin Davey.
-    Problem solver/creator.
-    SRE @ Google.
-    BSc. Computational Thinking.
-    Éireannach.
+  Eoin Davey.
+  - MSc. Mathematics @ Universiteit van Amsterdam.
+  - Former SRE @ Google.
+  - Éireannach.
 
 markdown: kramdown
 highlighter: rouge

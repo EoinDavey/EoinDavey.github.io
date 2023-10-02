@@ -1,0 +1,7 @@
+#!/bin/sh
+if [ "$JEKYLL_UID" != "0" ] && [ "$JEKYLL_UID" != "$(id -u jekyll)" ]; then
+  usermod  -o -u "$JEKYLL_UID" jekyll
+  groupmod -o -g "$JEKYLL_GID" jekyll
+fi
+
+exec "$@"
