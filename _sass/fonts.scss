@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css?family=Arvo:400,700,400italic');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+@font-face {
+	font-family: 'Computer Modern Serif';
+	src: url('/assets/fonts/CM/Serif/cmunrm.eot');
+	src: url('/assets/fonts/CM/Serif/cmunrm.eot?#iefix') format('embedded-opentype'),
+		 url('/assets/fonts/CM/Serif/cmunrm.woff') format('woff'),
+		 url('/assets/fonts/CM/Serif/cmunrm.ttf') format('truetype'),
+		 url('/assets/fonts/CM/Serif/cmunrm.svg#cmunrm') format('svg');
+	font-weight: normal;
+	font-style: normal;
+}
+
+
+@font-face {
+	font-family: 'Computer Modern Serif';
+	src: url('/assets/fonts/CM/Serif/cmunbx.eot');
+	src: url('/assets/fonts/CM/Serif/cmunbx.eot?#iefix') format('embedded-opentype'),
+		 url('/assets/fonts/CM/Serif/cmunbx.woff') format('woff'),
+		 url('/assets/fonts/CM/Serif/cmunbx.ttf') format('truetype'),
+		 url('/assets/fonts/CM/Serif/cmunbx.svg#cmunbx') format('svg');
+	font-weight: bold;
+	font-style: normal;
+}
+
+
+@font-face {
+	font-family: 'Computer Modern Serif';
+	src: url('/assets/fonts/CM/Serif/cmunti.eot');
+	src: url('/assets/fonts/CM/Serif/cmunti.eot?#iefix') format('embedded-opentype'),
+		 url('/assets/fonts/CM/Serif/cmunti.woff') format('woff'),
+		 url('/assets/fonts/CM/Serif/cmunti.ttf') format('truetype'),
+		 url('/assets/fonts/CM/Serif/cmunti.svg#cmunti') format('svg');
+	font-weight: normal;
+	font-style: italic;
+}
+
+
+@font-face {
+	font-family: 'Computer Modern Serif';
+	src: url('/assets/fonts/CM/Serif/cmunbi.eot');
+	src: url('/assets/fonts/CM/Serif/cmunbi.eot?#iefix') format('embedded-opentype'),
+		 url('/assets/fonts/CM/Serif/cmunbi.woff') format('woff'),
+		 url('/assets/fonts/CM/Serif/cmunbi.ttf') format('truetype'),
+		 url('/assets/fonts/CM/Serif/cmunbi.svg#cmunbi') format('svg');
+	font-weight: bold;
+	font-style: italic;
+}
+
+$base-font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+$base-font-serif: "Computer Modern Serif", Arvo, Monaco, serif;

@@ -1,0 +1,156 @@
+---
+---
+@use "fonts";
+@import "dinky";
+
+$dark-blue: #005acd;
+$light-blue: #0093cb;
+
+/* Layout */
+
+body {
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+header {
+    height: 80px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid lightgrey;
+    a {
+        font-size: 20px;
+        color: $light-blue;
+    }
+}
+
+#cv {
+    background-color: $dark-blue;
+    color: white;
+    padding: 2px 10px 2px 10px;
+    border-radius: 5px;
+}
+
+#namelogo {
+    font-family: fonts.$base-font-serif;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+#headerlinksright {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    column-gap: 48px;
+}
+
+#bio {
+    font-size: 24px;
+}
+
+#nameplate {
+    width: min-content;
+}
+
+#name {
+    margin: 0;
+    border-bottom: none;
+    padding-bottom: 0;
+    font-size: 96px;
+    width: max-content;
+    font-weight: bold;
+}
+
+#hero {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    column-gap: 50px;
+    flex-wrap: wrap;
+}
+
+#canvas {
+    border: none;
+    height: 500px;
+    width: 500px;
+}
+
+#cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    column-gap: 20px;
+}
+
+.card {
+    font-size: 24px;
+    width: 600px;
+    h1 {
+        margin: 0;
+        border-bottom: none;
+        padding-bottom: 20px;
+        color: $dark-blue;
+        font-weight: bold;
+    }
+    a {
+        color: $light-blue;
+    }
+    b {
+        font-weight: bold;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    #name {
+        font-size: 75px;
+    }
+    #canvas {
+        width: 350px;
+        height: 350px;
+    }
+    #headerlinksright {
+        column-gap: 10px;
+    }
+    body {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    header a {
+        font-size: 14px;
+    }
+    #name {
+        font-size: 50px;
+    }
+    #canvas {
+        width: 300px;
+        height: 300px;
+    }
+    #bio, .card {
+        font-size: 14px;
+    }
+    .flap {
+        line-height: 18px;
+    }
+    p, #flapdisplay {
+        margin-bottom: 10px;
+    }
+}
+@media screen and (max-width: 500px) {
+    #name {
+        font-size: 30px;
+    }
+    #canvas {
+        width: 200px;
+        height: 200px;
+    }
+}

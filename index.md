@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Vey.ie
+include_widget: true
 ---
 # Eoin Davey
 
