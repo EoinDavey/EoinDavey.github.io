@@ -1,4 +1,4 @@
-const canvas = document.getElementById("canvas");
+const canvas = document.getElementById("graph");
 const ratio = window.devicePixelRatio || 1;
 const rect = canvas.getBoundingClientRect();
 canvas.height = rect.height * ratio;
@@ -150,8 +150,8 @@ canvas.addEventListener('mouseleave', () => {
     pointer_inside = false;
 });
 canvas.addEventListener('mousemove', (e) => {
-    pointer_x = e.offsetX;
-    pointer_y = e.offsetY;
+    pointer_x = e.offsetX * ratio;
+    pointer_y = e.offsetY * ratio;
 });
 
 requestAnimationFrame(draw);

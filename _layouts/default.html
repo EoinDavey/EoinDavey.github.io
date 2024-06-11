@@ -1,39 +1,37 @@
 <!doctype html>
-<html lang="{{ site.lang | default: "en-US" }}">
-  <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+<html lang="en-IE">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
-    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-AMS-MML_HTMLorMML" type="text/javascript"></script>
-  </head>
-  <body>
-    <div class="wrapper">
-      <header>
-          <h1 class="header"><a href="/">{{ site.title | default: site.github.repository_name }}</a></h1>
-        <p class="header">{{ site.description | default: site.github.project_tagline | newline_to_br }}</p>
+        <link rel="stylesheet" href="{{ '/assets/css/theme.css' | relative_url }}">
+        {% if page.custom_css %}
+            {% for css_file in page.custom_css %}
+                <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/{{ css_file }}.css"></script>
+            {% endfor %}
+        {% endif %}
 
-        <ul>
-          <li><a class="buttons github" href="{{ site.github.owner_url }}">EoinDavey</a></li>
-          <li><a class="buttons email" href="mailto:eoind@vey.ie">eoind@vey.ie</a></li>
-          <li><a class="buttons twitter" href="https://twitter.com/edaveysligo">@edaveysligo</a></li>
-          <li><a class="buttons linkedin" href="http://linkedin.com/in/eoin-davey-37960486">LinkedIn</a></li>
-          <li><a class="buttons cv" href="https://docs.google.com/document/d/14gWh7T5lzNq0w3aPesylSC-1hQ93iwmKz71yhpBdMfg/edit?usp=sharing">My CV</a></li>
-          <li><a class="buttons" href="https://keyserver.ubuntu.com/pks/lookup?search=B4FB5A9E185D4A6E16AB8CDD709B9FAD1B269D9A&fingerprint=on&op=index">PGP Key</a></li>
-        </ul>
-
-      </header>
-
-      <section>
+        <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+        {% if page.custom_js %}
+            {% for js_file in page.custom_js %}
+                <script type="text/javascript" src="{{ site.baseurl }}/assets/js/{{ js_file }}.js" defer></script>
+            {% endfor %}
+        {% endif %}
+        <title>{{ page.title }}</title>
+        {% include mathjax.html %}
+    </head>
+    <body>
+        <header>
+            <a id='namelogo' href="/">λ <span id='fullname'>Eoin Davey</span></a>
+            <div id='headerlinksright'>
+                <a href='https://github.com/EoinDavey'>GitHub</a>
+                <a href='https://linkedin.com/in/eoin-davey-37960486'>LinkedIn</a>
+                <a href='https://keyserver.ubuntu.com/pks/lookup?search=B4FB5A9E185D4A6E16AB8CDD709B9FAD1B269D9A&fingerprint=on&op=index'>PGP</a>
+                <a id='cv' href='https://docs.google.com/document/d/14gWh7T5lzNq0w3aPesylSC-1hQ93iwmKz71yhpBdMfg/edit?usp=sharing'>CV</a>
+            </div>
+        </header>
+        <div id='content'>
         {{ content }}
-      </section>
-
-      {% if page.include_widget %}
-      <div id='widget'>
-      {% include widget.html %}
-      </div>
-      {% endif %}
-    </div>
-  </body>
+        </div>
+    </body>
 </html>

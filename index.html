@@ -1,0 +1,72 @@
+---
+layout: default
+custom_js:
+    - graphanim
+    - splitflap
+custom_css:
+    - splash
+    - splitflap
+title: Eoin Davey
+---
+<div id='nameplate'>
+    <h1 id='name'>Eoin Davey</h1>
+    <div id='bio'>
+        <p>Software Engineer with MSc Mathematics from the University of Amsterdam. Ex-Google SRE.</p>
+        Nerd for <div id='flapdisplay'>
+            {%- assign text = "MATHEMATICS " | split: "" -%}
+            {%- for c in text -%}
+            <div class='flapblock'>
+                <div class='flap flipup'>{{ c }}</div>
+                <div class='flap peeknext'></div>
+                <div class='flap flipdown'></div>
+                <div class='flap bottom'>{{ c }}</div>
+            </div>
+            {%- endfor -%}
+        </div>
+        <p>Éireannach📍Amsterdam</p>
+    </div>
+</div>
+<canvas id='graph'></canvas>
+<div class='card' id='projects'>
+    <h1>Projects</h1>
+    <ul>
+        <li><a href='https://try-setanta.ie'>Setanta</a>: The Irish programming language.</li>
+        <li><a href='https://github.com/EoinDavey/tsPEG'>tsPEG</a>: A strongly typed parser generator for Typescript.</li>
+    </ul>
+</div>
+<div class='card' id='recent'>
+    <h1>Recent Posts</h1>
+    <ul>
+        {%- assign rec = site.posts | where_exp: "post","post.hide != true" -%}
+        {% for post in rec limit: 3 %}
+            <li><a href='{{post.url}}'>{{post.title}}</a></li>
+        {%- endfor %}
+        <li><a href='{{site.base_url}}/blog'><b>All Posts</b></a></li>
+    </ul>
+</div>
+<div class='card' id='academics'>
+    <h1>Academics</h1>
+    <ul>
+        <li>MSc Thesis: <a href='https://drive.google.com/file/d/1VZ-_DZ0J2zXYRoqwPt_YeMKV--z1ZbEs/view?usp=sharing'><em>Local Flags; Bounding the Strong Chromatic Index</em></a></li>
+        <li>BSc Thesis: <a href='https://drive.google.com/file/d/1dknNotL3sW7vkDaBehSVDSwKUmYRusl1/view?usp=sharing'><em>Setanta: Developing an Irish programming language, learning environment, and an original parser generator for TypeScript</em></a></li>
+        <li> BSc Awards:
+            <ul>
+                <li>Chomsky prize for best final year results in BSc programme.</li>
+                <li>Microsoft prize for best final year project in Computer Science.</li>
+                <li>De Brún prize for outstanding performance in final year Pure Mathematics.</li>
+                <li><a href='/awards'><b>See All Awards</b></a></li>
+            </ul>
+        </li>
+    </ul>
+</div>
+<div class='card' id='programming'>
+    <h1>Programming</h1>
+    <ul>
+        <li>Represented Ireland at the IOI.</li>
+        <li>1st Place Irish Collegiate Programming Competition.</li>
+        <li>1st Place All Ireland Programming Olympiad.</li>
+        <li>3rd Place globally in HackMIT entry challenge.</li>
+        <li>3rd in Europe in IEEExtreme Programming Competition.</li>
+        <li><a href='/awards'><b>See All Awards</b></a></li>
+    </ul>
+</div>
