@@ -2,6 +2,7 @@
 layout: default
 title: Arclength Parameterisation Made Easy
 date: 14/10/2021
+mathjax: true
 ---
 
 # Arc-length Parameterisation Made Easy

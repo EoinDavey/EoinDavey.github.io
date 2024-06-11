@@ -1,6 +1,6 @@
 ---
 ---
-@use "fonts";
+@import "fonts";
 @keyframes flipup {
     from {
         transform: rotateX(0deg);
@@ -19,7 +19,7 @@
 }
 
 #flapdisplay {
-    font-family: "Bebas Neue", fonts.$base-font-sans;
+    font-family: "Bebas Neue", $base-font-sans;
     font-weight: bold;
     display: inline-block;
     margin-bottom: 20px;

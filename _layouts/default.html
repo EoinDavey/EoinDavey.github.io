@@ -18,7 +18,7 @@
             {% endfor %}
         {% endif %}
         <title>{{ page.title }}</title>
-        {% include mathjax.html %}
+        {% if page.mathjax %}{% include mathjax.html %}{% endif %}
     </head>
     <body>
         <header>

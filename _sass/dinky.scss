@@ -1,5 +1,5 @@
-@use "rouge-github";
-@use "fonts";
+@import "rouge-github";
+@import "fonts";
 
 $dark-blue: #005acd;
 $light-blue: #005acd;
@@ -29,7 +29,7 @@ time, mark, audio, video {
 /* Base text styles */
 
 body {
-    font-family: fonts.$base-font-sans;
+    font-family: $base-font-sans;
     font-size: 14px;
     color: #232323;
     background-color: #FBFAF7;
@@ -51,7 +51,7 @@ p, ul, ol, table, dl {
 }
 
 h1, h2, h3 {
-    font-family: fonts.$base-font-serif;
+    font-family: $base-font-serif;
     line-height: 1.3;
     font-weight: bold;
 }
@@ -196,7 +196,7 @@ table {
 }
 
 th {
-    font-family: fonts.$base-font-serif;
+    font-family: $base-font-serif;
     font-size: 18px;
     font-weight: normal;
     padding: 10px;
@@ -227,7 +227,7 @@ header {
 }
 
 #namelogo {
-    font-family: fonts.$base-font-serif;
+    font-family: $base-font-serif;
     font-weight: bold;
     font-size: 30px;
     flex-shrink: 0;
