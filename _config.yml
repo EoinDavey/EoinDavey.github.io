@@ -1,13 +1,7 @@
-theme: jekyll-theme-dinky
 future: false
 
 name: Vey.ie
-title: Vey.ie
-description: |
-  Eoin Davey.
-  - MSc. Mathematics @ Universiteit van Amsterdam.
-  - Former SRE @ Google.
-  - Éireannach.
+title: Eoin Davey
 
 markdown: kramdown
 highlighter: rouge
