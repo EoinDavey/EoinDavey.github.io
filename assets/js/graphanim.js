@@ -17,15 +17,24 @@ const pos = Array(N);
 for(let i = 0; i < N; ++i){
     pos[i] = [Math.random() * W, Math.random() * H];
 }
-function generateGraph(pos) {
+
+// Generate a random tree
+function generateGraph() {
+    // UFDS
+    const p = Array(N).fill(-1).map((_, i) => i);
+    const find = i => p[i] == i ? i : (p[i] = find(p[i]));
+    const union = (a, b) => {p[find(a)] = find(b); }
+
     const edgeList = [];
-    const tgt = 200;
-    for(let i = 0; i < tgt; i++) {
-        const u = Math.floor(Math.random() * N)
-        const v = Math.floor(Math.random() * N)
-        const w = Math.random();
-        if(u != v)
-            edgeList.push([u, v, w]);
+    for(let i = 0; i < N-1; ++i) {
+        let j = i;
+        while(true) {
+            j = Math.floor(Math.random() * N);
+            if(find(i) != find(j))
+                break;
+        }
+        edgeList.push([i, j]);
+        union(i, j);
     }
     return edgeList;
 }
@@ -60,25 +69,15 @@ let pointer_x = 0;
 let pointer_y = 0;
 let pointer_inside = false;
 
-function tryGet(name) {
-    const elem = document.getElementById(`${name}`);
-    if(elem === null)
-        return null;
-    document.getElementById(`${name}display`).innerHTML = elem.value;
-    return elem.value;
-}
-
 function draw() {
     const ctx = canvas.getContext("2d");
     ctx.clearRect(0, 0, W, H);
     ctx.lineWidth = 2;
     
-    const centerForce = tryGet('centerforce') || 100;
-    const repForce = tryGet('repforce') || 100;
-    const pullForce = tryGet('pullforce') || 50;
-    const pointerForce = tryGet('pointerforce') || 100;
-
-    const temperature = tryGet('temp') || 0.25;
+    const centerForce = 100;
+    const repForce = 100;
+    const pullForce = 50;
+    const pointerForce = 100;
 
     for(let i = 0; i < N; ++i)
         force[i] = forceToCenter(pos[i], centerForce);
@@ -103,9 +102,7 @@ function draw() {
     }
 
     for(const edge of edgeList) {
-        const [i, j, w] = edge;
-        if(w > temperature)
-            continue;
+        const [i, j] = edge;
         const d = [(pos[j][0] - pos[i][0]) / W, (pos[j][1] - pos[i][1]) / H];
         const pull = [pullForce * d[0], pullForce * d[1]];
         force[i][0] += pull[0];
@@ -120,9 +117,7 @@ function draw() {
     }
 
     for(const edge of edgeList) {
-        const [i, j, w] = edge;
-        if(w > temperature)
-            continue;
+        const [i, j] = edge;
         ctx.strokeStyle = "black";
         ctx.beginPath();
         ctx.moveTo(pos[i][0], pos[i][1]);

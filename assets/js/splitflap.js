@@ -60,17 +60,23 @@ function animateFlap(fn, nc) {
         });
 }
 
-const nouns = ['MATHEMATICS', 'GRAPH THEORY', 'ALGORITHMS', 'SCI FI', 'FICTION',
-    'CINEMA', 'FORMULA ONE', 'LINGUISTICS', 'GAEILGE', 'ENGINEERING', 'OPEN SOURCE'];
-const timeGap = 4;
-let ci = 0;
-function loopDisplay() {
-    let ni = Math.floor(Math.random() * nouns.length);
-    while(ni == ci) { ni = Math.floor(Math.random() * nouns.length); }
-    changeText(nouns[ni])
-        .then(() => { ci = ni; })
-        .then(() => new Promise(res => setTimeout(res, timeGap * 1000)))
-        .then(() => window.requestAnimationFrame(loopDisplay));
+const nouns = ['MATHEMATICS', 'GRAPH THEORY', 'COMBINATORICS', 'QUANTUM',
+    'FICTION', 'CINEMA', 'FORMULA ONE', 'GAEILGE', 'LINGUISTICS', 'CYCLING', 'PUZZLES',
+    'SYSTEMS', 'ALGORITHMS', 'OPTIMISATION', 'COMPUTING'];
+
+// Fisher-Yates shuffle
+let ci = nouns.length;
+while(ci != 0) {
+    let ri = Math.floor(Math.random() * ci);
+    ci--;
+    [nouns[ci], nouns[ri]] = [nouns[ri], nouns[ci]];
 }
 
-setTimeout(() => window.requestAnimationFrame(loopDisplay), (timeGap / 2) * 1000);
+const timeGap = 4;
+function loopDisplay(idx) {
+    changeText(nouns[idx])
+        .then(() => new Promise(res => setTimeout(res, timeGap * 1000)))
+        .then(() => window.requestAnimationFrame(() => loopDisplay((idx + 1) % nouns.length)));
+}
+
+window.requestAnimationFrame(() => loopDisplay(0));

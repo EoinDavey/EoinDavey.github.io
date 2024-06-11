@@ -4,6 +4,10 @@
     font-size: 24px;
 }
 
+#bio > p:last-child {
+    margin-bottom: 0;
+}
+
 #nameplate {
     align-self: center;
     width: min-content;
