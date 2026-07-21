@@ -5,6 +5,10 @@ title: Awards and Achievements
 
 # Academics
 
+## MSc Mathematics
+
+* Graduated summa cum laude (highest honour in Dutch system).
+
 ## BSc Computational Thinking
 
 * Graduated top of the class

@@ -27,6 +27,16 @@ title: Eoin Davey
     </div>
 </div>
 <canvas id='graph'></canvas>
+<div class='card' id='programming'>
+    <h1>What am I up to?</h1>
+    <ul>
+        <li>What's my <a href="https://docs.google.com/document/d/14gWh7T5lzNq0w3aPesylSC-1hQ93iwmKz71yhpBdMfg/edit?usp=sharing">job</a>?</li>
+        <li>What am I <a href="https://letterboxd.com/milliways/">watching</a>?</li>
+        <li>What am I <a href="https://app.thestorygraph.com/profile/milliways">reading</a>?</li>
+        <li>What am I <a href="https://github.com/EoinDavey">making</a>?</li>
+        <li>What have I <a href="/awards">won</a>?</li>
+    </ul>
+</div>
 <div class='card' id='projects'>
     <h1>Projects</h1>
     <ul>
@@ -34,19 +44,16 @@ title: Eoin Davey
         <li><a href='https://github.com/EoinDavey/tsPEG'>tsPEG</a>: A strongly typed parser generator for Typescript.</li>
     </ul>
 </div>
-<div class='card' id='recent'>
-    <h1>Recent Posts</h1>
-    <ul>
-        {%- assign rec = site.posts | where_exp: "post","post.hide != true" -%}
-        {% for post in rec limit: 3 %}
-            <li><a href='{{post.url}}'>{{post.title}}</a></li>
-        {%- endfor %}
-        <li><a href='{{site.base_url}}/blog'><b>All Posts</b></a></li>
-    </ul>
-</div>
 <div class='card' id='academics'>
     <h1>Academics</h1>
     <ul>
+        <li>
+            Papers:
+            <ul style="margin-bottom: 5px">
+                <li><a href="https://arxiv.org/abs/2607.12461">Local Flag Algebras</a></li>
+                <li><a href="https://arxiv.org/abs/2607.17421">Strong edge-colouring via local flag algebras</a></li>
+            </ul>
+        </li>
         <li>MSc Thesis: <a href='https://drive.google.com/file/d/1VZ-_DZ0J2zXYRoqwPt_YeMKV--z1ZbEs/view?usp=sharing'><em>Local Flags; Bounding the Strong Chromatic Index</em></a></li>
         <li>BSc Thesis: <a href='https://drive.google.com/file/d/1dknNotL3sW7vkDaBehSVDSwKUmYRusl1/view?usp=sharing'><em>Setanta: Developing an Irish programming language, learning environment, and an original parser generator for TypeScript</em></a></li>
         <li> BSc Awards:
@@ -57,16 +64,5 @@ title: Eoin Davey
                 <li><a href='/awards'><b>See All Awards</b></a></li>
             </ul>
         </li>
-    </ul>
-</div>
-<div class='card' id='programming'>
-    <h1>Programming</h1>
-    <ul>
-        <li>Represented Ireland at the IOI.</li>
-        <li>1st Place Irish Collegiate Programming Competition.</li>
-        <li>1st Place All Ireland Programming Olympiad.</li>
-        <li>3rd Place globally in HackMIT entry challenge.</li>
-        <li>3rd in Europe in IEEExtreme Programming Competition.</li>
-        <li><a href='/awards'><b>See All Awards</b></a></li>
     </ul>
 </div>
