@@ -41,6 +41,11 @@ body {
     padding-right: 50px;
 }
 
+sup {
+    vertical-align: super;
+    font-size: smaller;
+}
+
 h1, h2, h3, h4, h5, h6 {
     color:#232323;
     margin:36px 0 10px;
