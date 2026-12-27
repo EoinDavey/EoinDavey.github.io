@@ -30,4 +30,4 @@ EXPOSE 4000
 USER jekyll
 
 ENTRYPOINT ["/tmp/bootstrap/entrypoint"]
-CMD ["jekyll", "serve", "--host=0.0.0.0", "--watch", "-d", "/tmp/_site"]
+CMD ["jekyll", "serve", "--host=0.0.0.0", "--watch", "--drafts", "-d", "/tmp/_site"]
