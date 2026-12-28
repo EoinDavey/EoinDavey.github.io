@@ -7,6 +7,12 @@ mathjax: true
 
 # mscroggs.co.uk Advent Calendar 2026
 
+These are my solutions to the [mscroggs.co.uk](http://mscroggs.co.uk) Advent of Calender 2026
+puzzles. All credit for the puzzles is due to Matthew Scroggs. They're a great set of puzzles that
+he puts up for the advent period each year that I highly recommend.
+
+This post doesn't (for the moment) include the "meta" puzzle.
+
 ## Day 1
 
 > Holly writes the number one once, the number two twice, and so on until she writes the number ten
