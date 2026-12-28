@@ -1,7 +1,7 @@
 ---
 layout: default
 title: mscroggs.co.uk Advent Calendar 2026
-date: 26/12/2026
+date: 28/12/2026
 mathjax: true
 ---
 
@@ -277,7 +277,8 @@ The question is then, what's the largest 3-digit number which is 1 more than a s
 ## Day 10
 
 > Put the digits 1 to 9 (using each digit exactly once) in the boxes so that the sums are correct.
-> Today's number is the product of the numbers in the red boxes.
+> The sums should be read left to right and top to bottom ignoring the usual order of operations.
+> For example, 4+3×2 is 14, not 10. Today's number is the product of the numbers in the red boxes.
 
 $$
 \begin{array}{ccccccc}
@@ -293,7 +294,6 @@ $$
 
 <details markdown="1">
   <summary>Click to expand solution</summary>
-
 Let's put variables to each box:
 
 $$
@@ -637,4 +637,326 @@ So the puzzle is really asking, how many numbers are there between 10 and 1000 i
 We can cleanly fit all 4 possibilities for 20, 40, 60 up to 980. Then we also have to include 1000
 itself. This gives us \\(4 \times (980 / 20) + 1 = 4(49) + 1 = 197\\) in total.
 
+</details>
+
+## Day 17
+
+> Magic words have the following properties:
+> - Every letter is A, B, C or D.
+> - The first letter is A.
+> - Every A is followed by B.
+> - Every B is followed by A or C.
+> - Every C is followed by B or D.
+> - Every D is followed by C.
+>
+> There are five magic words that are five letters long: ABCBA, ABABA, ABCBC, ABCDC and ABABC.
+>
+> How many magic words are there that are 14 letters long?
+
+<details markdown="1">
+  <summary>Click to expand solution</summary>
+One thing we can notice is that we can split A, B, C and D into two pairs of roughly equivalent
+letters: (A, D) and (B, C). A or as the last letter force our hand, they can only be followed by
+one specific letter. B or C on the contrary can be followed by a letter from either pair. It will be
+useful for us to group them together into these pairs.
+
+Let's define:
+- \\(f(n)\\) as the number of magic words of length \\(n\\) which end in A or D
+- \\(g(n)\) as the number of magic words of length \\(n\\) which end in B or C
+
+We can find then some recurrence relations: For any word which ends in A or D, if we remove the last
+letter we must get a word ending in B or C. Going the other way, if we have a word ending in B or C
+we can add A or D respectively, so we find that
+
+$$
+f(n) = g(n-1)
+$$
+
+For a word ending in B or C, removing the last letter may give us a word ending in B or C *or* a
+word ending in A or D. In contrast, any word ending in A, B, C or D may have exactly one of B or C added to the end. Therefore:
+
+$$
+g(n) = f(n-1) + g(n-1)
+$$
+
+To count the total, let's introduce \\(t(n) = f(n) + g(n)\\). We can play around to find:
+
+$$
+\begin{aligned}
+t(n) &= f(n) + g(n)\\
+&= (g(n-1)) + (f(n-1) + g(n-1))\\
+&= (g(n-1)) + t(n-1)\\
+&= (f(n-2) + g(n-2)) + t(n-1)\\
+&= t(n-2) + t(n-1)\\
+&= t(n-1) + t(n-2)
+\end{aligned}
+$$
+
+Then, as we know that A must be the first letter, there is only one magic word of length 1 and none
+of length 0, so \\(t(0) = 1, t(0) = 1\\) so our sequence of \\(t\\) values is the Fibonacci
+sequence.
+
+To find \\(t(14)\\) we can either compute or look up the 14th Fibonacci number which is 377.
+
+</details>
+
+## Day 18
+
+> The expansion of \\((3x-2)^2\\) is \\(9x^2-12x+4\\). The sum of the coefficients of
+> \\(9x^2-12x+4\\) is 1.
+>
+> What is the sum of the coefficients in the expansion of \\((3x-1)^9\\)?
+
+
+<details markdown="1">
+  <summary>Click to expand solution</summary>
+The trick here is that for any polynomial \\(p(x) = a_kx^k + a_{k-1}x^{k-1} + \dots + a_1x+a_0\\)
+if we evaluate \\(p\\) at 1, we get the sum of the coefficients. All of the \\(x^i\\) terms just
+become 1 so we get \\(p(1) = a_k + a_{k-1} + \dots + a_1 + a_0\\).
+
+Therefore to find the sum of coefficients of \\((3x-1)^9\\) we don't need to expand it out, we can
+just compute \\((3(1)-1)^9 = 2^9 = 512\\).
+</details>
+
+## Day 19
+
+> Put the digits 1 to 9 (using each digit exactly once) in the boxes so that the sums are correct.
+> The sums should be read left to right and top to bottom ignoring the usual order of operations.
+> For example, 4+3×2 is 14, not 10. Today's number is the product of the numbers in the red boxes.
+
+$$
+\begin{array}{ccccccc}
+\fcolorbox{black}{pink}{$\phantom{00}$} & + & \fcolorbox{black}{white}{$\phantom{00}$} & \times & \fcolorbox{black}{white}{$\phantom{00}$} & = & 5 \\
+\times & \colorbox{gray}{$\phantom{00}$} & - & \colorbox{gray}{$\phantom{00}$} & + & & \\
+\fcolorbox{black}{white}{$\phantom{00}$} & - & \fcolorbox{black}{pink}{$\phantom{00}$} & + & \fcolorbox{black}{pink}{$\phantom{00}$} & = & 10 \\
++ & \colorbox{gray}{$\phantom{00}$} & + & \colorbox{gray}{$\phantom{00}$} & + & & \\
+\fcolorbox{black}{white}{$\phantom{00}$} & \div & \fcolorbox{black}{white}{$\phantom{00}$} & + & \fcolorbox{black}{white}{$\phantom{00}$} & = & 7 \\
+= & & = & & = & & \\
+29 & & 0 & & 15 & &
+\end{array}
+$$
+
+<details markdown="1">
+  <summary>Click to expand solution</summary>
+Let's put variables to each box:
+
+$$
+\begin{array}{ccccccc}
+a & + & b & \times & c & = & 5 \\
+\times &  & - &  & + & & \\
+d & - & e & + & f & = & 10 \\
++ &  & + &  & + & & \\
+g & \div & h & + & i & = & 7 \\
+= & & = & & = & & \\
+29 & & 0 & & 15 & &
+\end{array}
+$$
+
+First, note that \\((a + b) \times c = 5\\). 5 is prime so either 5 divides \\(a + b\\) or \\(c\\).
+Also each factor must be \\(\leq 5\\) so really either \\(a + b = 5\\) or \\(c = 5\\).
+
+If \\(c = 5\\) then \\(a + b = 1\\) which isn't possible as both are \\(\geq 1\\), so we must have
+\\(a + b = 5, c = 1\\).
+
+The only way \\(a + b = 5\\) can be true now that 1 is taken is via 2 and 3, so \\(\\{a,b\\} =
+\\{2,3\\}\\).
+
+Now, the first column tells us that \\(ad + g = 29\\). We know \\(4 \leq g \leq 9\\) so \\(20 \leq
+ad \leq 25\\). If \\(a = 2\\) then \\(d \geq 10\\) which isn't possible. Therefore \\(a = 2, b =
+3\\).
+
+$$
+\begin{array}{ccccccc}
+3 & + & 2 & \times & 1 & = & 5 \\
+\times &  & - &  & + & & \\
+d & - & e & + & f & = & 10 \\
++ &  & + &  & + & & \\
+g & \div & h & + & i & = & 7 \\
+= & & = & & = & & \\
+29 & & 0 & & 15 & &
+\end{array}
+$$
+
+Now the same inequality says \\(20 \leq 3d \leq 25\\). The only multiples of three possible are 21
+and 24, so \\(d\\) is either 7 or 8.
+
+If \\(d = 7\\), then \\(g = 8\\) so either way 8 is taken, by either \\(d\\) or \\(g\\).
+
+Taking a slight detour to the last column, \\(1 + f + i = 15\\) tells us \\(f + i = 14\\). We know
+both can't equal 7, so either it's 6 and 8, or 9 and 5. But we know that 8 is taken, so it must be 9
+and 5: \\(\\{f, i\\} = \\{5, 9\\}\\).
+
+Coming back to 8 being either \\(d\\) or \\(g\\): If \\(d = 8\\) then \\(3d + g = 29 \implies g =
+5\\) but we now know that 5 is either \\(f\\) or \\(i\\), so this isn't possible. Therefore \\(g =
+8\\) and \\(d\\) must be 7.
+
+$$
+\begin{array}{ccccccc}
+3 & + & 2 & \times & 1 & = & 5 \\
+\times &  & - &  & + & & \\
+7 & - & e & + & f & = & 10 \\
++ &  & + &  & + & & \\
+8 & \div & h & + & i & = & 7 \\
+= & & = & & = & & \\
+29 & & 0 & & 15 & &
+\end{array}
+$$
+
+The last row now tells us \\(8 = (7-i)h\\) so \\(h\\) is a factor of 8. 1, 2 and 8 are gone, so only
+4 remains: \\(h = 4\\) and by extension \\(i = 5\\).
+
+We can easily figure out then from the remainder that \\(f = 9\\) and \\(e = 6\\) to get our final
+grid:
+
+$$
+\begin{array}{ccccccc}
+3 & + & 2 & \times & 1 & = & 5 \\
+\times &  & - &  & + & & \\
+7 & - & 6 & + & 9 & = & 10 \\
++ &  & + &  & + & & \\
+8 & \div & 4 & + & 5 & = & 7 \\
+= & & = & & = & & \\
+29 & & 0 & & 15 & &
+\end{array}
+$$
+
+So our answer is \\(3 \times 6 \\times 9 = 162\\).
+
+</details>
+
+## Day 20
+
+> 2026³ is 8316073576. The last three digits of 2026³ are 576.
+>
+> What are the last three digits of 2026⁹⁸⁷⁶⁵⁴³²¹⁰?
+
+
+<details markdown="1">
+  <summary>Click to expand solution</summary>
+Asking for the last 3 digits is the same as asking for remainder modulo 1000, so we want to
+calculate \\(2026^{9876543210}\ \mathrm{mod}\ 1000\\). As 2026 is 26 mod 1000 we can replace that
+immediately with \\(26^{9876543210}\ \mathrm{mod}\ 1000\\).
+
+There are a few possible avenues we could try, e.g. [Euler's
+theorem](https://en.wikipedia.org/wiki/Euler%27s_theorem) but it's tricky as the numbers involved
+are not coprime. Instead we can hope that the powers of 26 have some nice structure we can use.
+
+If we compute \\(26^k\ \mathrm{mod}\ 1000\\) for some small values of \\(k\\) we do find a sequence
+which repeats: 26, 676, 576, 976, 376, 776, 176 then back to 576. Once we have a loop then we know
+that sequence will continue forever so we have a structure like
+
+```
+26 → 676 → 576 → 976 → 376 → 776 → 176
+            ↑                       │
+            └───────────────────────┘
+```
+
+We can read from this that as after the first 3 steps we have a loop of length 5, so:
+
+$$
+26^{3 + k} \equiv 26^{3 + k + 5i}\ \mathrm{mod}\ 1000
+$$
+
+for any integer \\(i\\). In other words, after the first 3 we can take the whole rest of the
+sequence and take a remainder when divided by 5 to find where we fall in the loop. We find that
+
+$$
+2026^{9876543210} \equiv 26^{9876543210} \equiv 26^{3 +9876543207} \equiv 26^{3 + 2} \equiv 26^5 =
+376\ \left(\mathrm{mod}\ 1000\right)
+$$
+
+</details>
+
+## Day 21
+
+> Two vertices of a triangle lie at the points (22,-11) and (18,-19). The third vertex lies on the
+> parabola \\(y = x^2\\). What is the smallest possible area that the triangle could have?
+
+<details markdown="1">
+  <summary>Click to expand solution</summary>
+Using the [shoelace formula](https://en.wikipedia.org/wiki/Shoelace_formula) we can write a formula
+for the area of the triangle where the three points are (22, -11), (18, -19) and \\((x,x^2)\\). We
+get:
+
+$$
+\begin{aligned}
+&\frac{1}{2}\left|(22(-19) - (-11)(18)) + (18x^2-(-19)x) + (x(-11) - x^2(22))\right|\\
+&= \frac{1}{2}|(-418 + 198) + (18x^2+19x) + (-11x - 22x^2)|\\
+&= \frac{1}{2}|-220 - 4x^2+8x|\\
+&= \frac{1}{2}|4x^2-8x+220|\\
+&=|2x^2-4x+110|
+\end{aligned}
+$$
+
+Then as \\(2x^2-4x+110\\) is always positive, this is equal to \\(2x^2-4x+110\\).
+
+We can find the minimum then by taking a derivative and finding where it is zero. The derivative is
+\\(4x-4\\), so if \\(4x-4=0\\) then \\(x = 1\\).
+
+This gives us a triangle with vertices (22, -11), (18, -19), (1, 1) with area 108.
+</details>
+
+## Day 22
+
+> There are five positive numbers less than 50 whose digits are all non-zero and add up to 9. There
+> are 9, 18, 27, 36 and 45.
+>
+> How many positive integers are there whose digits are all non-zero and add up to 9?
+
+
+<details markdown="1">
+  <summary>Click to expand solution</summary>
+We can again use [stars and bars](https://en.wikipedia.org/wiki/Stars_and_bars_(combinatorics))
+method to approach this.
+
+As our target total is 9, each of the integers which sum up to 9 must be less \\(\leq 9\\). This
+means instead of thinking in terms of the digits of a number we can instead just think about ordered
+sets of numbers, i.e. instead of thinking about "45" we can think of it just in terms of the
+collection (4, 5).
+
+If we fix the number of digits first, we can ask "how many ordered collections of \\(k\\)
+integers are all non-zero and add up to 9". This can again be answered with the [stars and
+bars](https://en.wikipedia.org/wiki/Stars_and_bars_(combinatorics)) method, which tells us for any
+pair of positive integers \\(n\\) and \\(k\\), the number of \\(k\\)-tuples of positive integers
+whose sum is \\(n\\) is equal to \\(\binom{n - 1}{k - 1}\\).
+
+Therefore, for \\(k\\) digits we have \\(\binom{9-1}{k-1} = \binom{8}{k-1}\\) possibilities. To find
+the total number of possibilities we can then sum over all possible numbers of digits. We can only
+have at most 9 digits as all the 10-digit numbers with no zeros would sum to 10 or more. So our
+total is given by:
+
+$$
+\begin{aligned}
+\sum_{i=1}^9 \binom{8}{i-1} = \sum_{i=0}^8 \binom{8}{i} = 2^8 = 256
+\end{aligned}
+$$
+
+</details>
+
+## Day 23
+
+> Very magic words have the following properties:
+> - Every letter is A, B or C.
+> - The word contains exactly one A.
+> - The word contains at most one C.
+> - There are four very magic words that are two letters long: CA, AB, BA and AC.
+>
+> How many very magic words are there that are 14 letters long?
+
+<details markdown="1">
+  <summary>Click to expand solution</summary>
+Each word contains exactly 1 A, so we have 14 choices of where to put this A. Then, there is
+possibly one C. There are 13 remaining places where that C could be, or a 14th option where there is
+no C at all. The remaining places are then all filled with B's so we get a total of \\(14\times
+14=196\\) words.
+</details>
+
+## Day 24
+
+> What is 50% of 712 plus 712% of 50?
+
+<details markdown="1">
+  <summary>Click to expand solution</summary>
+We can solve this by taking advantage of the fact that x% of y is the same as y% of x. So 50% of 712
+\+ 712% of 50 is the same as 50% of 712 + 50% of 712 which is 100% of 712.
 </details>
