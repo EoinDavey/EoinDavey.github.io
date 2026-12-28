@@ -144,8 +144,9 @@ g & + & h & + & i & = & 22 \\
 \end{array}
 $$
 
-First, \\(a\times d\times g = 63\\) is divisible by 7 so one of \\(a, d, g\\) multiply to 9. They
-can't both be 3 so they're 9 and 1. Therefore \\(\\{a, d, g\\} = \\{1, 7, 9\\}\\).
+First, \\(a\times d\times g = 63\\) is divisible by 7 so one of \\(a, d, g\\) must be 7. The other
+two must then multiply to 9 (so the total is 63). They can't both be 3 so they're 9 and 1.
+Therefore \\(\\{a, d, g\\} = \\{1, 7, 9\\}\\).
 
 \\(c\times f\times i=90\\) implies \\(c\times f\times i\\) is divisible by 9. The two 3
 factors can't come from \\(3\times 3\\) by uniqueness, so either one of the variables is 9, or two
@@ -154,8 +155,8 @@ of them are 3 and 6. 9 is already taken, so the factors must be 3 and 6, leaving
 
 This leaves 2, 4 and 8 for \\(b, e, h\\).
 
-The first row tells us \\(a + b + c = 9\\), this implies each of \\(a, b, c \leq 6\\). In
-particular then \\(a\\) can't be 9 or 7, so \\(a = 1\\).
+The first row tells us \\(a + b + c = 9\\), this implies each of \\(a, b, c \leq 6\\). We know
+\\(a\\) is either 1, 9 or 7 from above, so we know it must be 1: \\(a = 1\\).
 
 This leaves \\(b + c = 8\\). We know \\(b\\) can only be 2, 4 or 8. 8 isn't possible as \\(c\\)
 would be 0. 4 isn't possible as \\(c\\) would also be 4. Therefore \\(b = 2\\) and \\(c = 6\\).
@@ -541,7 +542,7 @@ If you take any \\(S\\) which is good for \\(n\\) and remove \\(n\\) from \\(S\\
 
 Going the other way, if you take any \\(S'\\) which is good for any \\(n-k\\) where \\(k\\) is odd, you can add \\(n\\) to \\(S'\\) you get a set \\(S\\) which is good for \\(n\\). You can remove \\(n\\) as we did in the previous step to get back to where you started, so this is a 1-1 relationship.
 
-What this tells us is that, if we let \\f(n)\\) mean the number of good sets for \\(n\\) we have
+What this tells us is that, if we let \\(f(n)\\) mean the number of good sets for \\(n\\) we have
 this relationship:
 
 $$
@@ -656,13 +657,13 @@ itself. This gives us \\(4 \times (980 / 20) + 1 = 4(49) + 1 = 197\\) in total.
 <details markdown="1">
   <summary>Click to expand solution</summary>
 One thing we can notice is that we can split A, B, C and D into two pairs of roughly equivalent
-letters: (A, D) and (B, C). A or as the last letter force our hand, they can only be followed by
+letters: (A, D) and (B, C). A or D as the last letter force our hand, they can only be followed by
 one specific letter. B or C on the contrary can be followed by a letter from either pair. It will be
 useful for us to group them together into these pairs.
 
 Let's define:
 - \\(f(n)\\) as the number of magic words of length \\(n\\) which end in A or D
-- \\(g(n)\) as the number of magic words of length \\(n\\) which end in B or C
+- \\(g(n)\\) as the number of magic words of length \\(n\\) which end in B or C
 
 We can find then some recurrence relations: For any word which ends in A or D, if we remove the last
 letter we must get a word ending in B or C. Going the other way, if we have a word ending in B or C
@@ -693,7 +694,7 @@ t(n) &= f(n) + g(n)\\
 $$
 
 Then, as we know that A must be the first letter, there is only one magic word of length 1 and none
-of length 0, so \\(t(0) = 1, t(0) = 1\\) so our sequence of \\(t\\) values is the Fibonacci
+of length 0, so \\(t(0) = 1, t(1) = 1\\) so our sequence of \\(t\\) values is the Fibonacci
 sequence.
 
 To find \\(t(14)\\) we can either compute or look up the 14th Fibonacci number which is 377.
