@@ -3,6 +3,7 @@ layout: default
 title: mscroggs.co.uk Advent Calendar 2026
 date: 28/12/2026
 mathjax: true
+published: false
 ---
 
 # mscroggs.co.uk Advent Calendar 2026
