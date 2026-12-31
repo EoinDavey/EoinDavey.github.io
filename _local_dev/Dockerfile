@@ -1,15 +1,15 @@
-FROM ruby:alpine
+FROM ruby:4.0.10-alpine
 
 ENV JEKYLL_DATA_DIR=/srv/jekyll
-ENV JEKYLL_UID=1001
-ENV JEKYLL_GID=1001
+ENV JEKYLL_UID=1000
+ENV JEKYLL_GID=1000
 
 RUN apk --no-cache add \
     build-base \
     shadow
 
-RUN addgroup -Sg 1001 jekyll
-RUN adduser  -Su 1001 -G \
+RUN addgroup -Sg 1000 jekyll
+RUN adduser  -Su 1000 -G \
   jekyll jekyll
 
 RUN gem install jekyll

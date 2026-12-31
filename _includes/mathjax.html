@@ -1,11 +1,13 @@
 <script>
 MathJax = {
   tex: {
-    inlineMath: [['\\(', '\\)']]
+    inlineMath: [['\\(', '\\)']],
+    packages: {'[+]': ['newcommand']}
   },
   svg: {
     fontCache: 'global'
-  }
+  },
+  loader: {load: ['[tex]/newcommand']},
 };
 </script>
 <script type="text/javascript" id="MathJax-script" async
