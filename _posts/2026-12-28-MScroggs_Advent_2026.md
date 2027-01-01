@@ -12,7 +12,8 @@ These are my solutions to the [mscroggs.co.uk](http://mscroggs.co.uk) Advent of 
 puzzles. All credit for the puzzles is due to Matthew Scroggs. They're a great set of puzzles that
 he puts up for the advent period each year that I highly recommend.
 
-This post doesn't (for the moment) include the "meta" puzzle.
+I've put the solution to the overall "meta" puzzle in its own post [here]({% post_url
+2027-01-01-MScroggs_Advent_Meta_2026 %}).
 
 ## Day 1
 
